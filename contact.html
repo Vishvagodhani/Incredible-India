@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Feedback - Incredible India</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1>Contact & Feedback</h1>
+    </header>
+    
+    <nav class="main-nav">
+        <div class="nav-container">
+            <button class="mobile-toggle" aria-label="Toggle Menu">☰</button>
+            <div class="nav-links">
+                <a href="./home.html">Home</a>
+                <a href="./about.html">About</a>
+                <a href="./places.html">Places</a>
+                <a href="./gallery.html">Gallery</a>
+                <a href="./travelinfo.html">Travel Info</a>
+                <a href="./contact.html">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container section-padding">
+        <div class="contact-form-container">
+            <!-- Form Card -->
+            <form class="glass-panel" novalidate>
+                <h2 style="text-align: center; margin-bottom: 30px; font-size: 2rem;">Share Your Travel Inquiry</h2>
+                
+                <div class="form-grid">
+                    <!-- Visitor Details Header -->
+                    <div class="form-section-title">👤 Visitor Details</div>
+
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" class="form-control" placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" class="form-control" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mo">Phone Number</label>
+                        <input type="tel" id="mo" class="form-control" placeholder="10-digit mobile number" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="age">Age</label>
+                        <input type="number" id="age" class="form-control" placeholder="Enter your age">
+                    </div>
+
+                    <!-- Travel Info Header -->
+                    <div class="form-section-title">🧭 Travel Information</div>
+
+                    <div class="form-group form-full-width">
+                        <label>Type of Traveller</label>
+                        <div class="radio-checkbox-group">
+                            <label class="option-label">
+                                <input type="radio" name="t" value="solo" checked>
+                                Solo Traveller
+                            </label>
+                            <label class="option-label">
+                                <input type="radio" name="t" value="family">
+                                Family Group
+                            </label>
+                            <label class="option-label">
+                                <input type="radio" name="t" value="friends">
+                                Friends Group
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group form-full-width">
+                        <label>What are you interested in?</label>
+                        <div class="radio-checkbox-group">
+                            <label class="option-label">
+                                <input type="checkbox" id="interest-history">
+                                History & Monuments
+                            </label>
+                            <label class="option-label">
+                                <input type="checkbox" id="interest-nature">
+                                Nature & Lakes
+                            </label>
+                            <label class="option-label">
+                                <input type="checkbox" id="interest-food">
+                                Local Food & Markets
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group form-full-width">
+                        <label for="month">Planned Month of Visit</label>
+                        <select id="month" class="form-control">
+                            <option value="">-- Select Month --</option>
+                            <option value="jan">January</option>
+                            <option value="feb">February</option>
+                            <option value="mar">March</option>
+                            <option value="apr">April</option>
+                            <option value="may">May</option>
+                            <option value="jun">June</option>
+                            <option value="jul">July</option>
+                            <option value="aug">August</option>
+                            <option value="sep">September</option>
+                            <option value="oct">October</option>
+                            <option value="nov">November</option>
+                            <option value="dec">December</option>
+                        </select>
+                    </div>
+
+                    <!-- Message Header -->
+                    <div class="form-section-title">💬 Your Message</div>
+
+                    <div class="form-group form-full-width">
+                        <label for="message">Message / Questions</label>
+                        <textarea id="message" class="form-control" rows="5" placeholder="Write your feedback, inquiry, or questions here..."></textarea>
+                    </div>
+
+                    <!-- Buttons -->
+                    <div class="form-actions">
+                        <button type="submit" class="btn-primary">Submit Form</button>
+                        <button type="reset" class="btn-secondary">Reset Fields</button>
+                    </div>
+                </div>
+            </form>
+
+            <!-- Location & Contact Panel -->
+            <section class="glass-panel" style="margin-top: 50px; text-align: center;">
+                <h2 style="margin-bottom: 25px;">Location & Contact Details</h2>
+                
+                <div class="img" style="margin-bottom: 30px; overflow: hidden; border-radius: var(--radius-md);">
+                    <img src="https://www.mapsofindia.com/maps/india-political-map.jpg" alt="India Map" style="max-width: 100%; height: auto; border: 5px solid white; box-shadow: var(--shadow-md); border-radius: var(--radius-md);">
+                </div>
+                
+                <div class="contact-box" style="width: 100%; max-width: 600px; margin: 0 auto; background: var(--navy); color: white; padding: 25px; border-radius: var(--radius-md); text-align: left; box-shadow: var(--shadow-md);">
+                    <p style="color: white; margin-bottom: 12px; font-size: 1rem;"><strong style="color: var(--gold);">📍 Location:</strong> Tourist Information Center, Main Road, Rajkot, Gujarat, India</p>
+                    <p style="color: white; margin-bottom: 12px; font-size: 1rem;"><strong style="color: var(--gold);">📧 Email:</strong> travel@world.com</p>
+                    <p style="color: white; margin-bottom: 0; font-size: 1rem;"><strong style="color: var(--gold);">📞 Phone:</strong> +91 99730 15831</p>
+                </div>
+            </section>
+        </div>
+
+        <!-- Navigation Links -->
+        <div class="page-links">
+            <a href="./travelinfo.html" class="btn-secondary">← Back: Travel Info</a>
+            <a href="./home.html" class="btn-primary">Home Page →</a>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>Thank you for visiting this Incredible India tourist guide website.</p>
+        <p>&copy; 2026 Incredible India. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
