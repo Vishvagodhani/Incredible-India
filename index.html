@@ -3,308 +3,775 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Incredible India - Discover India's Beauty</title>
+    <meta name="description" content="Incredible India — A luxury editorial travel journal exploring India's royal heritage, sacred rivers, misty mountains, coasts, wildlife, and living culture.">
+    <title>Incredible India — Stories, Heritage &amp; Unforgettable Journeys</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header class="site-header">
-        <h1>Welcome to Incredible India</h1>
-    </header>
-    
-    <nav class="main-nav">
-        <div class="nav-container">
-            <button class="mobile-toggle" aria-label="Toggle Menu">☰</button>
+    <!-- Sticky Transparent-to-Solid Navigation -->
+    <nav class="site-nav" aria-label="Primary Navigation">
+        <div class="nav-inner">
+            <a href="./index.html" class="nav-brand" aria-label="Incredible India Home">
+                <svg class="nav-brand-mark" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+                    <circle cx="18" cy="18" r="15.5" opacity="0.55"/>
+                    <path d="M18 5C21.5 11.5 21.5 20 18 25C14.5 20 14.5 11.5 18 5Z"/>
+                    <path d="M18 25C22 19 27.5 16.5 31 16C28.5 22 23.5 25.5 18 25Z"/>
+                    <path d="M18 25C14 19 8.5 16.5 5 16C7.5 22 12.5 25.5 18 25Z"/>
+                    <line x1="12" y1="28.5" x2="24" y2="28.5"/>
+                </svg>
+                <span class="nav-brand-text">
+                    <span class="nav-brand-title">Incredible India</span>
+                    <span class="nav-brand-sub">The Travel Journal</span>
+                </span>
+            </a>
+
+            <button type="button" class="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false">&#9776;</button>
+
             <div class="nav-links">
                 <a href="./index.html">Home</a>
                 <a href="./about.html">About</a>
-                <a href="./places.html">Places</a>
+                <a href="#explorer">Explore</a>
+                <a href="./places.html">Destinations</a>
                 <a href="./gallery.html">Gallery</a>
                 <a href="./travelinfo.html">Travel Info</a>
                 <a href="./contact.html">Contact</a>
             </div>
         </div>
     </nav>
-    
-    <div class="hero-wrapper" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1524492412937-b28074a5d7da?ixlib=rb-1.2.1&auto=format&fit=crop&w=1470&q=80');">
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
-            <h1>Discover India's Heritage</h1>
-            <p>This website is a comprehensive tourist guide for any Indian city or state that you choose, for example Udaipur, Rajkot, Jaipur, or Kerala.</p>
-            <a href="#topplaces" class="btn-primary">Explore Now</a>
+
+    <!-- Full-Screen Cinematic Hero Section -->
+    <header class="hero-cinema" id="top">
+        <div class="hero-slides" aria-hidden="true"></div>
+        <div class="hero-scrim" aria-hidden="true"></div>
+
+        <div class="hero-inner">
+            <div class="hero-copy">
+                <div class="eyebrow eyebrow--gold">Edition 2026 &middot; Luxury Cultural Travel</div>
+                <h1 class="hero-title">
+                    <span class="hero-line"><span class="hero-line-inner">India is Not Just a Destination.</span></span>
+                    <span class="hero-line"><span class="hero-line-inner">It&rsquo;s an <em>Emotion.</em></span></span>
+                </h1>
+                <div class="hero-emotion-wrap">
+                    <span>A Journey of</span>
+                    <span class="hero-emotion-word">Timeless Wonder</span>
+                </div>
+                <p class="hero-sub">Discover stories, cultures and unforgettable journeys &mdash; from Udaipur&rsquo;s mirror-calm palaces and Alleppey&rsquo;s backwaters to Ladakh&rsquo;s sapphire skies and Meghalaya&rsquo;s cloud-fed waterfalls.</p>
+                <div class="hero-actions">
+                    <a href="#explorer" class="btn-luxury">Explore India &rarr;</a>
+                    <a href="#destinations" class="btn-ghost-light">Curated Destinations</a>
+                </div>
+            </div>
+
+            <!-- Floating Live Destination Card -->
+            <aside class="hero-dest-card" aria-label="Featured Destination Preview">
+                <div class="hero-dest-meta">
+                    <span>Now Viewing</span>
+                    <span data-hero-coords>27.1751&deg; N, 78.0421&deg; E</span>
+                </div>
+                <h3 data-hero-location>Taj Mahal</h3>
+                <div class="hero-dest-state" data-hero-state>Agra, Uttar Pradesh</div>
+                <p class="hero-dest-note" data-hero-note>A marble ode carved in morning light</p>
+                <div class="hero-dest-footer">
+                    <div class="hero-slide-dots" role="tablist" aria-label="Hero destination slides"></div>
+                    <a href="#explorer" data-hero-link class="link-editorial link-editorial--light">Discover &rarr;</a>
+                </div>
+            </aside>
         </div>
-    </div>
 
-    <main class="container">
-        <!-- Intro Section with Video and Image -->
-        <div class="glass-panel intro-grid">
-            <div class="intro-video-wrapper">
-                <video controls muted>
-                    <source src="./video/From KlickPin CF 79th Independence Day whatsapp status _Independence Day Status _ Jai Hind [Video] _ Nature art painting Baby clip art My photo gallery.mp4" type="video/mp4">
-                    Your browser does not support the video tag.
-                </video>
-            </div>
-            
-            <div class="intro-text-wrapper">
-                <h2 style="margin-bottom: 15px; font-size: 1.75rem;">Explore the Land of Diversity</h2>
-                <p>India, officially the Republic of India, is the seventh-largest country by geographical area in the world. It is a beautiful country in South Asia, famous worldwide for its "unity in diversity." The majestic Himalayas guard India's north, while its long coastlines are fringed with beautiful palm trees.</p>
-                <p>To the north, India is bordered by the world’s highest mountain chain, the Himalayas, where foothill valleys and jungles cover the northernmost regions. Further south, plateaus, tropical rainforests, and sandy deserts are bordered by palm-fringed beaches.</p>
-                <p>India is the second most populous country in the world, with over 1.4 billion people, representing a rich tapestry of cultures, languages, and religions.</p>
-                <p>India has a unique culture and is one of the oldest and greatest civilizations of the world. Since its independence, India has achieved remarkable socio-economic progress. The country covers an area of 3,287,263 sq. km, extending from the snow-covered Himalayan heights to the tropical rainforests of the south.</p>
-                <p>India is the very definition of unity in diversity. Over the millennia, various cultures and traditions have blended into India's vibrant identity. The diversity of languages alone is amazing, including Hindi, Marathi, Telugu, Tamil, Urdu, Bengali, Malayalam, and thousands of others.</p>
-            </div>
-            
-            <div class="intro-image-wrapper">
-                <img src="https://media.assettype.com/outlooktraveller/2024-07/b6209844-ee89-4465-865d-8cf44a8b0c3f/shutterstock_1108265582.jpg" alt="Scenic landscape of India">
+        <a href="#stats" class="hero-scroll-cue" aria-label="Scroll to explore">
+            <span>Scroll</span>
+            <span class="scroll-line" aria-hidden="true"></span>
+        </a>
+    </header>
+
+    <!-- Interactive Travel Statistics Strip -->
+    <section id="stats" class="stats-strip" aria-label="India Travel Statistics">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item reveal">
+                    <div class="stat-value" data-count-to="28" data-suffix="+">28+</div>
+                    <div class="stat-label">States &amp; 8 Union Territories</div>
+                </div>
+                <div class="stat-item reveal reveal-delay-1">
+                    <div class="stat-value" data-count-to="43" data-suffix="+">43+</div>
+                    <div class="stat-label">UNESCO Heritage Sites</div>
+                </div>
+                <div class="stat-item reveal reveal-delay-2">
+                    <div class="stat-value" data-count-to="3.28" data-decimals="2" data-suffix="M">3.28M</div>
+                    <div class="stat-label">Sq. Km of Diversity</div>
+                </div>
+                <div class="stat-item reveal reveal-delay-3">
+                    <div class="stat-value" data-count-to="22" data-suffix="+">22+</div>
+                    <div class="stat-label">Major Languages Spoken</div>
+                </div>
+                <div class="stat-item reveal">
+                    <div class="stat-value" data-count-to="100" data-suffix="+">100+</div>
+                    <div class="stat-label">Curated Visual Stories</div>
+                </div>
             </div>
         </div>
+    </section>
 
-        <!-- Top Places Section -->
-        <section id="topplaces" class="section-padding">
-            <div class="section-title">
-                <h2>Top Highlights of India</h2>
-            </div>
-            <div class="topplaces-grid">
-                <div class="top-place-card">
-                    <h3>🏛️ Historical Monuments</h3>
-                    <ul>
-                        <li>Taj Mahal - Agra</li>
-                        <li>Qutub Minar - Delhi</li>
-                        <li>Amer Fort - Jaipur</li>
-                        <li>Red Fort - Delhi</li>
-                        <li>Hampi - Karnataka</li>
-                    </ul>
-                </div>
-                <div class="top-place-card">
-                    <h3>🌿 Natural Attractions</h3>
-                    <ul>
-                        <li>Dal Lake - Kashmir</li>
-                        <li>Nainital Lake - Uttarakhand</li>
-                        <li>Ooty - Tamil Nadu</li>
-                        <li>Munnar - Kerala</li>
-                        <li>Goa Beaches - Goa</li>
-                    </ul>
-                </div>
-                <div class="top-place-card">
-                    <h3>🛕 Religious & Spiritual</h3>
-                    <ul>
-                        <li>Varanasi - Uttar Pradesh</li>
-                        <li>Kedarnath - Uttarakhand</li>
-                        <li>Tirupati - Andhra Pradesh</li>
-                        <li>Rameshwaram - Tamil Nadu</li>
-                        <li>Golden Temple - Amritsar</li>
-                    </ul>
-                </div>
-                <div class="top-place-card">
-                    <h3>🛍️ Shopping & Local Markets</h3>
-                    <ul>
-                        <li>Chandni Chowk - Delhi</li>
-                        <li>Johari Bazaar - Jaipur</li>
-                        <li>Crawford Market - Mumbai</li>
-                        <li>New Market - Kolkata</li>
-                        <li>Laad Bazaar - Hyderabad</li>
-                    </ul>
-                </div>
-                <div class="top-place-card">
-                    <h3>🍽️ Food Streets & Night Life</h3>
-                    <ul>
-                        <li>Khau Galli - Mumbai</li>
-                        <li>Connaught Place - Delhi</li>
-                        <li>Brigade Road - Bengaluru</li>
-                        <li>Park Street - Kolkata</li>
-                        <li>Baga Beach - Goa</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <!-- Explore India by Region -->
-        <section class="section-padding">
-            <div class="section-title">
-                <h2>Explore India by Region</h2>
-            </div>
-            
-            <div class="regions-grid">
-                <div class="region-card">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Northwest_India_map.svg/330px-Northwest_India_map.svg.png" alt="North India map">
-                    <h3>North</h3>
-                    <p class="region-card-text">Chandigarh, Delhi, Haryana, Himachal Pradesh, Jammu and Kashmir, Ladakh, Punjab, Rajasthan, Uttar Pradesh, Uttarakhand</p>
-                </div>
-                
-                <div class="region-card">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Northeast_India.svg/250px-Northeast_India.svg.png" alt="North East India map">
-                    <h3>North East</h3>
-                    <p class="region-card-text">Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura</p>
-                </div>
-                
-                <div class="region-card">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/East_India.svg" alt="East India map">
-                    <h3>East</h3>
-                    <p class="region-card-text">Andaman and Nicobar Islands, Bihar, Jharkhand, Odisha, West Bengal</p>
-                </div>
-                
-                <div class="region-card">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Central_India.svg/250px-Central_India.svg.png" alt="Central India map">
-                    <h3>Central</h3>
-                    <p class="region-card-text">Chhattisgarh, Madhya Pradesh</p>
-                </div>
-                
-                <div class="region-card">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Western_India.svg" alt="West India map">
-                    <h3>West</h3>
-                    <p class="region-card-text">Dadra and Nagar Haveli and Daman and Diu, Goa, Gujarat, Maharashtra</p>
-                </div>
-                
-                <div class="region-card">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/South_India.svg/250px-South_India.svg.png" alt="South India map">
-                    <h3>South</h3>
-                    <p class="region-card-text">Andhra Pradesh, Karnataka, Kerala, Lakshadweep, Puducherry, Tamil Nadu, Telangana</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Tour Packages Section -->
-        <section class="section-padding">
-            <div class="section-title">
-                <h2>Popular Tour Packages</h2>
-            </div>
-            
-            <div class="packages-grid">
-                <div class="package-card">
-                    <h3>Packages by State</h3>
-                    <div>Jammu & Kashmir</div>
-                    <div>Rajasthan</div>
-                    <div>Kerala</div>
-                    <div>Uttarakhand</div>
-                    <div>Himachal</div>
-                    <div>Madhya Pradesh</div>
-                    <div>Karnataka</div>
-                    <div>Maharashtra</div>
-                    <div>Gujarat</div>
-                </div>
-                <div class="package-card">
-                    <h3>Holidays by Interest</h3>
-                    <div>Wildlife</div>
-                    <div>Adventure</div>
-                    <div>Honeymoon</div>
-                    <div>Beach</div>
-                    <div>Pilgrimage</div>
-                    <div>Hill Station</div>
-                    <div>Heritage Tours</div>
-                    <div>Ayurveda Tours</div>
-                    <div>Cultural</div>
-                    <div>Special Interest</div>
-                </div>
-                <div class="package-card">
-                    <h3>Popular Tour Packages</h3>
-                    <div>Golden Triangle Tour</div>
-                    <div>Classical India Tour</div>
-                    <div>Golden Triangle with Tiger Tour</div>
-                    <div>Sikkim Darjeeling Tour</div>
-                    <div>Frozen River Trek</div>
-                </div>
-                <div class="package-card">
-                    <h3>Luxury Train Tour</h3>
-                    <div>Palace on Wheels</div>
-                    <div>Heritage on Wheels</div>
-                    <div>Maharaja Express</div>
-                    <div>Royal Rajasthan on Wheels</div>
-                    <div>Buddhist Circuit Train</div>
-                </div>
-                <div class="package-card">
-                    <h3>Special Packages</h3>
-                    <div>Indian Wildlife Tour</div>
-                    <div>Temple Trails Tour India</div>
-                    <div>Buddhist Circuit Tours</div>
-                    <div>Himalayan Wonder</div>
-                </div>
-                <div class="package-card">
-                    <h3>Fixed Departure Tour</h3>
-                    <div>Chadar Trek</div>
-                    <div>Chopta - Chandrashila Trek</div>
-                    <div>Snow Leopard</div>
-                    <div>Dzongri Goecha La Trek</div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Holiday Ideas Section -->
-        <section class="section-padding">
-            <div class="section-title">
-                <h2>Holiday Ideas</h2>
-            </div>
-            
-            <div class="holiday-grid">
-                <div class="holiday-card">
-                    <h3>Adventure Tourism</h3>
-                    <div class="list-wrapper">
-                        <div class="list-item">Trekking</div>
-                        <div class="list-item">Skiing</div>
-                        <div class="list-item">Motor Biking</div>
-                        <div class="list-item">Peak Climbing</div>
-                        <div class="list-item">Mountain Biking</div>
-                        <div class="list-item">River Rafting</div>
-                        <div class="list-item">Horse Safari</div>
-                        <div class="list-item">Camel Safari</div>
-                        <div class="list-item">Jeep Safari</div>
+    <main>
+        <!-- Editorial Heritage Intro (Preserving Existing Video & Narrative) -->
+        <section class="section-pad band-ivory">
+            <div class="container">
+                <div class="intro-editorial-grid">
+                    <div class="intro-copy reveal">
+                        <div class="eyebrow">The Land of Diversity</div>
+                        <h2 style="margin-bottom: 24px;">One Subcontinent, a Thousand Living Worlds</h2>
+                        <p class="lead-dropcap">India, officially the Republic of India, is the seventh-largest country by geographical area in the world. It is a timeless land in South Asia celebrated everywhere for its &ldquo;unity in diversity.&rdquo; The majestic Himalayas guard India&rsquo;s north, while its long coastlines are fringed with swaying palms and golden tides.</p>
+                        <p>To the north, foothill valleys and lush forests descend from the world&rsquo;s highest peaks. Further south, ancient plateaus, tropical rainforests, and luminous salt deserts open onto warm palm-fringed beaches. Home to over 1.4 billion people, India weaves together an unmatched tapestry of cultures, sacred traditions, and living artistry.</p>
+                        <p>Covering 3,287,263 sq. km, India is one of the oldest continuous civilizations on Earth. Over millennia, dynasties, poets, and travellers shaped a shared identity expressed in Hindi, Marathi, Telugu, Tamil, Urdu, Bengali, Malayalam, Gujarati, and thousands of regional dialects.</p>
+                        <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:28px;">
+                            <a href="./about.html" class="btn-outline-dark">About Heritage &rarr;</a>
+                            <a href="./travelinfo.html" class="link-editorial" style="align-self:center;">Plan Your Journey &rarr;</a>
+                        </div>
                     </div>
-                </div>
-                <div class="holiday-card">
-                    <h3>Pilgrimage Tourism</h3>
-                    <div class="list-wrapper">
-                        <div class="list-item">Hindu</div>
-                        <div class="list-item">Sikh</div>
-                        <div class="list-item">Christianity</div>
-                        <div class="list-item">Buddhism</div>
-                        <div class="list-item">Jain</div>
-                        <div class="list-item">Muslim</div>
+
+                    <div class="intro-media-stack reveal reveal-delay-1">
+                        <div class="intro-video-frame">
+                            <video controls muted playsinline poster="images/113.jpg">
+                                <source src="./video/From KlickPin CF 79th Independence Day whatsapp status _Independence Day Status _ Jai Hind [Video] _ Nature art painting Baby clip art My photo gallery.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                        <div class="intro-sub-photo">
+                            <img src="images/101.jpg" alt="Munnar tea plantations in Kerala" loading="lazy">
+                        </div>
+                        <div class="intro-sub-photo">
+                            <img src="images/172.jpg" alt="Rann of Kutch illuminated tents in Gujarat" loading="lazy">
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Suggested 3-Day Plan -->
-        <section class="section-padding">
-            <div class="section-title">
-                <h2>Suggested 3-Day General Itinerary</h2>
+        <!-- Interactive India Explorer (Clickable SVG Map + Search + Details) -->
+        <section id="explorer" class="section-pad band-dark">
+            <div class="container">
+                <div class="editorial-header editorial-header--center reveal">
+                    <div class="eyebrow eyebrow--gold eyebrow--center">Interactive Atlas</div>
+                    <h2>Explore India by Region</h2>
+                    <p>Select any region on the map, click a destination pin, or search below to uncover iconic states, best travel seasons, and signature experiences.</p>
+                </div>
+
+                <!-- Search & Region Pills Toolbar -->
+                <div class="explorer-toolbar reveal">
+                    <div class="explorer-search-wrap">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                        <input type="search" class="explorer-search" placeholder="Search Rajasthan, Kerala, Taj, Kutch, Hampi..." aria-label="Search destinations in India">
+                        <button type="button" class="explorer-search-clear" aria-label="Clear search">&times;</button>
+                    </div>
+
+                    <div class="explorer-region-pills" role="group" aria-label="Filter by Indian region">
+                        <button type="button" class="region-pill active" data-region="north">North</button>
+                        <button type="button" class="region-pill" data-region="north-east">North East</button>
+                        <button type="button" class="region-pill" data-region="east">East</button>
+                        <button type="button" class="region-pill" data-region="central">Central</button>
+                        <button type="button" class="region-pill" data-region="west">West</button>
+                        <button type="button" class="region-pill" data-region="south">South</button>
+                    </div>
+                </div>
+
+                <!-- Dynamic Search Results -->
+                <div class="explorer-search-results" aria-live="polite"></div>
+
+                <!-- Map + Side Detail Panel -->
+                <div class="explorer-layout reveal" style="margin-top: 28px;">
+                    <div class="india-map-stage">
+                        <svg class="india-map-svg" viewBox="0 0 580 630" role="img" aria-label="Interactive regional map of India">
+                            <!-- NORTH INDIA (J&K, Ladakh, HP, Uttarakhand, Punjab, Haryana, Delhi, Rajasthan, UP) -->
+                            <path class="map-region active" data-region="north" tabindex="0" role="button" aria-label="Explore North India"
+                                d="M168,48 L205,40 L238,62 L254,88 L228,118 L244,142 L262,162 L248,186 L282,208 L314,228 L316,252 L288,266 L262,256 L246,242 L222,238 L200,262 L176,282 L152,292 L124,274 L106,242 L98,214 L126,184 L154,158 L166,132 L150,104 L160,72 Z"/>
+
+                            <!-- CENTRAL INDIA (Madhya Pradesh, Chhattisgarh) -->
+                            <path class="map-region" data-region="central" tabindex="0" role="button" aria-label="Explore Central India"
+                                d="M152,292 L176,282 L200,262 L222,238 L246,242 L262,256 L288,266 L296,288 L302,326 L284,368 L266,386 L252,356 L246,332 L212,334 L172,330 L156,314 Z"/>
+
+                            <!-- WEST INDIA (Gujarat, Maharashtra, Goa) -->
+                            <path class="map-region" data-region="west" tabindex="0" role="button" aria-label="Explore West India"
+                                d="M68,286 L96,274 L124,274 L152,292 L156,314 L172,330 L212,334 L246,332 L244,358 L224,380 L194,394 L178,430 L166,448 L154,442 L144,398 L138,358 L128,334 L106,356 L82,336 L68,312 Z"/>
+
+                            <!-- EAST INDIA (Bihar, Jharkhand, West Bengal, Odisha) -->
+                            <path class="map-region" data-region="east" tabindex="0" role="button" aria-label="Explore East India"
+                                d="M288,266 L316,252 L314,228 L352,226 L380,224 L394,218 L404,242 L398,274 L408,310 L394,332 L366,356 L338,382 L308,392 L284,368 L302,326 L296,288 Z"/>
+
+                            <!-- ANDAMAN & NICOBAR (East) -->
+                            <path class="map-region" data-region="east" tabindex="0" role="button" aria-label="Explore Andaman and Nicobar Islands"
+                                d="M454,488 L466,494 L464,536 L454,534 Z M464,552 L474,556 L472,584 L462,582 Z"/>
+
+                            <!-- NORTH EAST (Sikkim, Assam, Meghalaya, Arunachal, Nagaland, Manipur, Mizoram, Tripura) -->
+                            <path class="map-region" data-region="north-east" tabindex="0" role="button" aria-label="Explore North East India"
+                                d="M380,224 L394,208 L406,216 L404,234 L424,222 L462,196 L508,184 L538,200 L524,228 L502,248 L488,286 L472,308 L458,286 L444,296 L430,278 L412,262 L398,256 L404,242 L394,218 Z"/>
+
+                            <!-- SOUTH INDIA (Telangana, Andhra, Karnataka, Kerala, Tamil Nadu) -->
+                            <path class="map-region" data-region="south" tabindex="0" role="button" aria-label="Explore South India"
+                                d="M166,448 L178,430 L194,394 L224,380 L244,358 L252,356 L266,386 L284,368 L308,392 L292,424 L274,458 L264,502 L248,546 L220,584 L204,578 L188,538 L172,492 Z"/>
+
+                            <!-- Interactive Destination Pins -->
+                            <g class="map-pin" data-state="kashmir-ladakh" tabindex="0" role="button" aria-label="Kashmir and Ladakh">
+                                <circle class="pin-ring" cx="198" cy="86" r="11"/>
+                                <circle class="pin-dot" cx="198" cy="86" r="4.5"/>
+                                <text class="map-pin-label" x="212" y="89">Kashmir &amp; Ladakh</text>
+                            </g>
+
+                            <g class="map-pin" data-state="himachal" tabindex="0" role="button" aria-label="Himachal Pradesh">
+                                <circle class="pin-ring" cx="206" cy="140" r="8"/>
+                                <circle class="pin-dot" cx="206" cy="140" r="3.5"/>
+                            </g>
+
+                            <g class="map-pin" data-state="delhi" tabindex="0" role="button" aria-label="Delhi">
+                                <circle class="pin-ring" cx="212" cy="193" r="9"/>
+                                <circle class="pin-dot" cx="212" cy="193" r="4"/>
+                                <text class="map-pin-label" x="224" y="196">Delhi</text>
+                            </g>
+
+                            <g class="map-pin active" data-state="rajasthan" tabindex="0" role="button" aria-label="Rajasthan">
+                                <circle class="pin-ring" cx="160" cy="238" r="11"/>
+                                <circle class="pin-dot" cx="160" cy="238" r="4.8"/>
+                                <text class="map-pin-label" x="90" y="242">Rajasthan</text>
+                            </g>
+
+                            <g class="map-pin" data-state="uttar-pradesh" tabindex="0" role="button" aria-label="Uttar Pradesh">
+                                <circle class="pin-ring" cx="268" cy="232" r="9"/>
+                                <circle class="pin-dot" cx="268" cy="232" r="4"/>
+                                <text class="map-pin-label" x="280" y="236">Agra &amp; Varanasi</text>
+                            </g>
+
+                            <g class="map-pin" data-state="gujarat" tabindex="0" role="button" aria-label="Gujarat">
+                                <circle class="pin-ring" cx="118" cy="306" r="10"/>
+                                <circle class="pin-dot" cx="118" cy="306" r="4.5"/>
+                                <text class="map-pin-label" x="58" y="302">Gujarat</text>
+                            </g>
+
+                            <g class="map-pin" data-state="madhya-pradesh" tabindex="0" role="button" aria-label="Madhya Pradesh">
+                                <circle class="pin-ring" cx="218" cy="296" r="10"/>
+                                <circle class="pin-dot" cx="218" cy="296" r="4.5"/>
+                                <text class="map-pin-label" x="231" y="300">MP</text>
+                            </g>
+
+                            <g class="map-pin" data-state="maharashtra" tabindex="0" role="button" aria-label="Maharashtra">
+                                <circle class="pin-ring" cx="176" cy="368" r="10"/>
+                                <circle class="pin-dot" cx="176" cy="368" r="4.5"/>
+                                <text class="map-pin-label" x="188" y="372">Maharashtra</text>
+                            </g>
+
+                            <g class="map-pin" data-state="goa" tabindex="0" role="button" aria-label="Goa">
+                                <circle class="pin-ring" cx="160" cy="436" r="9"/>
+                                <circle class="pin-dot" cx="160" cy="436" r="4"/>
+                                <text class="map-pin-label" x="122" y="440">Goa</text>
+                            </g>
+
+                            <g class="map-pin" data-state="karnataka" tabindex="0" role="button" aria-label="Karnataka">
+                                <circle class="pin-ring" cx="206" cy="466" r="9"/>
+                                <circle class="pin-dot" cx="206" cy="466" r="4"/>
+                                <text class="map-pin-label" x="218" y="469">Karnataka</text>
+                            </g>
+
+                            <g class="map-pin" data-state="kerala" tabindex="0" role="button" aria-label="Kerala">
+                                <circle class="pin-ring" cx="196" cy="542" r="10"/>
+                                <circle class="pin-dot" cx="196" cy="542" r="4.5"/>
+                                <text class="map-pin-label" x="142" y="546">Kerala</text>
+                            </g>
+
+                            <g class="map-pin" data-state="tamil-nadu" tabindex="0" role="button" aria-label="Tamil Nadu">
+                                <circle class="pin-ring" cx="242" cy="524" r="10"/>
+                                <circle class="pin-dot" cx="242" cy="524" r="4.5"/>
+                                <text class="map-pin-label" x="255" y="528">Tamil Nadu</text>
+                            </g>
+
+                            <g class="map-pin" data-state="odisha" tabindex="0" role="button" aria-label="Odisha">
+                                <circle class="pin-ring" cx="348" cy="356" r="9"/>
+                                <circle class="pin-dot" cx="348" cy="356" r="4"/>
+                                <text class="map-pin-label" x="360" y="360">Odisha</text>
+                            </g>
+
+                            <g class="map-pin" data-state="west-bengal" tabindex="0" role="button" aria-label="West Bengal">
+                                <circle class="pin-ring" cx="386" cy="300" r="10"/>
+                                <circle class="pin-dot" cx="386" cy="300" r="4.5"/>
+                                <text class="map-pin-label" x="398" y="304">West Bengal</text>
+                            </g>
+
+                            <g class="map-pin" data-state="meghalaya" tabindex="0" role="button" aria-label="Meghalaya">
+                                <circle class="pin-ring" cx="446" cy="252" r="10"/>
+                                <circle class="pin-dot" cx="446" cy="252" r="4.5"/>
+                                <text class="map-pin-label" x="458" y="256">Meghalaya</text>
+                            </g>
+
+                            <g class="map-pin" data-state="assam" tabindex="0" role="button" aria-label="Assam">
+                                <circle class="pin-ring" cx="476" cy="226" r="9"/>
+                                <circle class="pin-dot" cx="476" cy="226" r="4"/>
+                                <text class="map-pin-label" x="488" y="229">Assam</text>
+                            </g>
+
+                            <g class="map-pin" data-state="sikkim" tabindex="0" role="button" aria-label="Sikkim and Arunachal">
+                                <circle class="pin-ring" cx="394" cy="216" r="8"/>
+                                <circle class="pin-dot" cx="394" cy="216" r="3.5"/>
+                            </g>
+
+                            <g class="map-pin" data-state="andaman" tabindex="0" role="button" aria-label="Andaman and Nicobar Islands">
+                                <circle class="pin-ring" cx="459" cy="512" r="8"/>
+                                <circle class="pin-dot" cx="459" cy="512" r="3.5"/>
+                                <text class="map-pin-label" x="472" y="516">Andaman</text>
+                            </g>
+                        </svg>
+
+                        <div class="map-legend">
+                            <span><i style="background:var(--saffron-bright);"></i> Active Region</span>
+                            <span><i style="background:var(--gold-light);"></i> Clickable State Pin</span>
+                            <span>Click any shape or pin to explore</span>
+                        </div>
+                    </div>
+
+                    <!-- Dynamic Editorial Detail Panel -->
+                    <div class="explorer-panel" aria-live="polite"></div>
+                </div>
+
+                <!-- Preserved 6 Regional Directory Cards -->
+                <div class="regions-summary-grid reveal">
+                    <button type="button" class="region-summary-card active" data-region="north">
+                        <h4>North India</h4>
+                        <p>Chandigarh, Delhi, Haryana, Himachal Pradesh, Jammu &amp; Kashmir, Ladakh, Punjab, Rajasthan, Uttar Pradesh, Uttarakhand</p>
+                    </button>
+                    <button type="button" class="region-summary-card" data-region="north-east">
+                        <h4>North East</h4>
+                        <p>Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura</p>
+                    </button>
+                    <button type="button" class="region-summary-card" data-region="east">
+                        <h4>East India</h4>
+                        <p>Andaman &amp; Nicobar Islands, Bihar, Jharkhand, Odisha, West Bengal</p>
+                    </button>
+                    <button type="button" class="region-summary-card" data-region="central">
+                        <h4>Central India</h4>
+                        <p>Chhattisgarh, Madhya Pradesh</p>
+                    </button>
+                    <button type="button" class="region-summary-card" data-region="west">
+                        <h4>West India</h4>
+                        <p>Dadra &amp; Nagar Haveli and Daman &amp; Diu, Goa, Gujarat, Maharashtra</p>
+                    </button>
+                    <button type="button" class="region-summary-card" data-region="south">
+                        <h4>South India</h4>
+                        <p>Andhra Pradesh, Karnataka, Kerala, Lakshadweep, Puducherry, Tamil Nadu, Telangana</p>
+                    </button>
+                </div>
             </div>
-            
-            <div class="itinerary-timeline">
-                <div class="timeline-step">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <h3>Day 1: City Palace & Royal Attractions</h3>
-                        <p>Begin your trip with guided walks through ancient forts, central palaces, and immediate local monuments to appreciate the history.</p>
+        </section>
+
+        <!-- "Find Your Kind of India" Interactive Discovery -->
+        <section id="discovery" class="section-pad band-warm">
+            <div class="container">
+                <div class="editorial-header editorial-header--center reveal">
+                    <div class="eyebrow eyebrow--center">Tailored Journeys</div>
+                    <h2>Find Your Kind of India</h2>
+                    <p>Every traveller arrives seeking a different rhythm. Choose what stirs your spirit to uncover destinations curated to match.</p>
+                </div>
+
+                <div class="discovery-tabs reveal" role="tablist" aria-label="Travel style categories"></div>
+                <div class="discovery-tagline reveal"></div>
+                <div class="discovery-grid reveal"></div>
+            </div>
+        </section>
+
+        <!-- Signature Destination Showcase Cards -->
+        <section id="destinations" class="section-pad band-ivory">
+            <div class="container">
+                <div class="editorial-header-row reveal">
+                    <div class="editorial-header">
+                        <div class="eyebrow">Signature Destinations</div>
+                        <h2>Icons of Indian Wonder</h2>
+                        <p>From gilded palaces and serene backwaters to cloud-draped waterfalls and salt flats beneath starlight.</p>
+                    </div>
+                    <a href="./places.html" class="btn-outline-dark">View All Guides &rarr;</a>
+                </div>
+
+                <div id="featured-destinations-grid" class="destinations-editorial-grid"></div>
+            </div>
+        </section>
+
+        <!-- Horizontal Destination Storytelling Section -->
+        <section class="section-pad band-dark">
+            <div class="container">
+                <div class="editorial-header-row reveal">
+                    <div class="editorial-header">
+                        <div class="eyebrow eyebrow--gold">Visual Essays</div>
+                        <h2>Journeys Told in Golden Light</h2>
+                        <p>Drag horizontally or step through six photographic dispatches captured across India&rsquo;s most unforgettable hours.</p>
+                    </div>
+                    <div class="story-rail-controls">
+                        <button type="button" class="rail-btn" data-rail-prev aria-label="Previous story">&larr;</button>
+                        <button type="button" class="rail-btn" data-rail-next aria-label="Next story">&rarr;</button>
                     </div>
                 </div>
-                <div class="timeline-step">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <h3>Day 2: Temples, Museums & Traditional Shopping</h3>
-                        <p>Spend your second day visiting prominent spiritual shrines, local museums, and purchasing traditional handicrafts in historic bazaars.</p>
-                    </div>
+
+                <div class="story-rail" aria-label="Horizontal destination storytelling gallery"></div>
+            </div>
+        </section>
+
+        <!-- Top Highlights of India (Preserved Original Lists) -->
+        <section id="topplaces" class="section-pad band-ivory">
+            <div class="container">
+                <div class="editorial-header editorial-header--center reveal">
+                    <div class="eyebrow eyebrow--center">The Essential Index</div>
+                    <h2>Top Highlights of India</h2>
+                    <p>Iconic landmarks, sacred shrines, natural sanctuaries, bustling bazaars, and late-night food lanes worth planning your journey around.</p>
                 </div>
-                <div class="timeline-step">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <h3>Day 3: Lakes, Hill Views & Food Streets</h3>
-                        <p>Wind down your journey in the lap of nature or by a scenic lake, and wrap up by tasting authentic cuisines on popular nightlife food streets.</p>
+
+                <div class="highlights-grid reveal">
+                    <div class="highlight-card">
+                        <div class="highlight-index">01</div>
+                        <h3>Historical Monuments</h3>
+                        <ul>
+                            <li>Taj Mahal &ndash; Agra</li>
+                            <li>Qutub Minar &ndash; Delhi</li>
+                            <li>Amer Fort &ndash; Jaipur</li>
+                            <li>Red Fort &ndash; Delhi</li>
+                            <li>Hampi &ndash; Karnataka</li>
+                        </ul>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-index">02</div>
+                        <h3>Natural Attractions</h3>
+                        <ul>
+                            <li>Dal Lake &ndash; Kashmir</li>
+                            <li>Nainital Lake &ndash; Uttarakhand</li>
+                            <li>Ooty &ndash; Tamil Nadu</li>
+                            <li>Munnar &ndash; Kerala</li>
+                            <li>Goa Beaches &ndash; Goa</li>
+                        </ul>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-index">03</div>
+                        <h3>Religious &amp; Spiritual</h3>
+                        <ul>
+                            <li>Varanasi &ndash; Uttar Pradesh</li>
+                            <li>Kedarnath &ndash; Uttarakhand</li>
+                            <li>Tirupati &ndash; Andhra Pradesh</li>
+                            <li>Rameshwaram &ndash; Tamil Nadu</li>
+                            <li>Golden Temple &ndash; Amritsar</li>
+                        </ul>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-index">04</div>
+                        <h3>Shopping &amp; Markets</h3>
+                        <ul>
+                            <li>Chandni Chowk &ndash; Delhi</li>
+                            <li>Johari Bazaar &ndash; Jaipur</li>
+                            <li>Crawford Market &ndash; Mumbai</li>
+                            <li>New Market &ndash; Kolkata</li>
+                            <li>Laad Bazaar &ndash; Hyderabad</li>
+                        </ul>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-index">05</div>
+                        <h3>Food Streets &amp; Night Life</h3>
+                        <ul>
+                            <li>Khau Galli &ndash; Mumbai</li>
+                            <li>Connaught Place &ndash; Delhi</li>
+                            <li>Brigade Road &ndash; Bengaluru</li>
+                            <li>Park Street &ndash; Kolkata</li>
+                            <li>Baga Beach &ndash; Goa</li>
+                        </ul>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Next Page Navigation -->
-        <div class="page-links">
-            <a href="./about.html" class="btn-primary">Next: About Destination →</a>
-        </div>
+        <!-- Travel Inspiration Quote Band -->
+        <section class="inspiration-band" aria-label="Travel Inspiration">
+            <img class="inspiration-bg" src="images/161.jpg" alt="" loading="lazy">
+            <div class="inspiration-inner reveal">
+                <div class="inspiration-mark" aria-hidden="true">&ldquo;</div>
+                <blockquote class="inspiration-quote">India is the cradle of the human race, the birthplace of human speech, the mother of history, the grandmother of legend, and the great grandmother of tradition.</blockquote>
+                <div class="inspiration-author">Mark Twain</div>
+                <div class="inspiration-role">Author &amp; Traveller</div>
+                <div class="quote-dots" role="tablist" aria-label="Inspiration quotes"></div>
+            </div>
+        </section>
+
+        <!-- Curated Tour Packages & Holiday Ideas (Preserved) -->
+        <section class="section-pad band-warm">
+            <div class="container">
+                <div class="editorial-header editorial-header--center reveal">
+                    <div class="eyebrow eyebrow--center">Curated Itineraries</div>
+                    <h2>Popular Tour Packages &amp; Holiday Ideas</h2>
+                    <p>Classic circuits, luxury heritage trains, Himalayan treks, and spiritual trails across the subcontinent.</p>
+                </div>
+
+                <div class="packages-grid reveal">
+                    <div class="package-card">
+                        <h3>Packages by State</h3>
+                        <div class="package-tags">
+                            <span>Jammu &amp; Kashmir</span>
+                            <span>Rajasthan</span>
+                            <span>Kerala</span>
+                            <span>Uttarakhand</span>
+                            <span>Himachal</span>
+                            <span>Madhya Pradesh</span>
+                            <span>Karnataka</span>
+                            <span>Maharashtra</span>
+                            <span>Gujarat</span>
+                        </div>
+                    </div>
+                    <div class="package-card">
+                        <h3>Holidays by Interest</h3>
+                        <div class="package-tags">
+                            <span>Wildlife</span>
+                            <span>Adventure</span>
+                            <span>Honeymoon</span>
+                            <span>Beach</span>
+                            <span>Pilgrimage</span>
+                            <span>Hill Station</span>
+                            <span>Heritage Tours</span>
+                            <span>Ayurveda Tours</span>
+                            <span>Cultural</span>
+                            <span>Special Interest</span>
+                        </div>
+                    </div>
+                    <div class="package-card">
+                        <h3>Popular Tour Packages</h3>
+                        <div class="package-tags">
+                            <span>Golden Triangle Tour</span>
+                            <span>Classical India Tour</span>
+                            <span>Golden Triangle with Tiger</span>
+                            <span>Sikkim Darjeeling Tour</span>
+                            <span>Frozen River Trek</span>
+                        </div>
+                    </div>
+                    <div class="package-card">
+                        <h3>Luxury Train Tours</h3>
+                        <div class="package-tags">
+                            <span>Palace on Wheels</span>
+                            <span>Heritage on Wheels</span>
+                            <span>Maharajas&rsquo; Express</span>
+                            <span>Royal Rajasthan on Wheels</span>
+                            <span>Buddhist Circuit Train</span>
+                        </div>
+                    </div>
+                    <div class="package-card">
+                        <h3>Special Packages</h3>
+                        <div class="package-tags">
+                            <span>Indian Wildlife Tour</span>
+                            <span>Temple Trails Tour</span>
+                            <span>Buddhist Circuit Tours</span>
+                            <span>Himalayan Wonder</span>
+                        </div>
+                    </div>
+                    <div class="package-card">
+                        <h3>Fixed Departure Tours</h3>
+                        <div class="package-tags">
+                            <span>Chadar Trek</span>
+                            <span>Chopta &ndash; Chandrashila Trek</span>
+                            <span>Snow Leopard</span>
+                            <span>Dzongri Goecha La Trek</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="holiday-grid reveal">
+                    <div class="holiday-card">
+                        <h3>Adventure Tourism</h3>
+                        <div class="holiday-list">
+                            <div>Trekking</div>
+                            <div>Skiing</div>
+                            <div>Motor Biking</div>
+                            <div>Peak Climbing</div>
+                            <div>Mountain Biking</div>
+                            <div>River Rafting</div>
+                            <div>Horse Safari</div>
+                            <div>Camel Safari</div>
+                            <div>Jeep Safari</div>
+                        </div>
+                    </div>
+                    <div class="holiday-card">
+                        <h3>Pilgrimage Tourism</h3>
+                        <div class="holiday-list">
+                            <div>Hindu</div>
+                            <div>Sikh</div>
+                            <div>Christianity</div>
+                            <div>Buddhism</div>
+                            <div>Jain</div>
+                            <div>Muslim</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Suggested 3-Day Editorial Itinerary (Preserved) -->
+        <section class="section-pad band-ivory">
+            <div class="container">
+                <div class="editorial-header editorial-header--center reveal">
+                    <div class="eyebrow eyebrow--center">Sample Pacing</div>
+                    <h2>Suggested 3-Day General Itinerary</h2>
+                    <p>A timeless blueprint for experiencing any historic Indian city with grace and unhurried wonder.</p>
+                </div>
+
+                <div class="itinerary-timeline reveal">
+                    <div class="timeline-step">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-day">Day 01</div>
+                            <h3>City Palace &amp; Royal Attractions</h3>
+                            <p>Begin your trip with guided walks through ancient forts, central palaces, and immediate local monuments to appreciate the history and craftsmanship.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-day">Day 02</div>
+                            <h3>Temples, Museums &amp; Traditional Shopping</h3>
+                            <p>Spend your second day visiting prominent spiritual shrines, local museums, and selecting authentic handicrafts in centuries-old bazaars.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-day">Day 03</div>
+                            <h3>Lakes, Hill Views &amp; Food Streets</h3>
+                            <p>Wind down your journey in the lap of nature or beside a tranquil lake, ending with authentic regional cuisine along vibrant evening food streets.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Preview with Lightbox -->
+        <section class="section-pad band-warm">
+            <div class="container">
+                <div class="editorial-header-row reveal">
+                    <div class="editorial-header">
+                        <div class="eyebrow">Photo Archive</div>
+                        <h2>Captured Across the Subcontinent</h2>
+                        <p>Click any frame to open the full-screen lightbox viewer, or step into the complete 96-photo gallery.</p>
+                    </div>
+                    <a href="./gallery.html" class="btn-luxury">Open Full Gallery &rarr;</a>
+                </div>
+
+                <div class="home-gallery-grid reveal">
+                    <div class="home-gallery-tile tall">
+                        <img src="images/113.jpg" alt="Taj Mahal reflection at dawn" loading="lazy">
+                        <div class="home-gallery-caption">
+                            <strong>Taj Mahal</strong>
+                            <span>Uttar Pradesh</span>
+                        </div>
+                    </div>
+                    <div class="home-gallery-tile wide">
+                        <img src="images/130.jpg" alt="Varkala red cliffs and Arabian Sea beach" loading="lazy">
+                        <div class="home-gallery-caption">
+                            <strong>Varkala Cliff Beach</strong>
+                            <span>Kerala</span>
+                        </div>
+                    </div>
+                    <div class="home-gallery-tile">
+                        <img src="images/175.jpg" alt="Greater one-horned rhinos at Kaziranga" loading="lazy">
+                        <div class="home-gallery-caption">
+                            <strong>Kaziranga National Park</strong>
+                            <span>Assam</span>
+                        </div>
+                    </div>
+                    <div class="home-gallery-tile">
+                        <img src="images/185.jpg" alt="Bandra-Worli Sea Link in Mumbai" loading="lazy">
+                        <div class="home-gallery-caption">
+                            <strong>Mumbai Sea Link</strong>
+                            <span>Maharashtra</span>
+                        </div>
+                    </div>
+                    <div class="home-gallery-tile wide">
+                        <img src="images/112.jpg" alt="Waterfall at sunset in Meghalaya" loading="lazy">
+                        <div class="home-gallery-caption">
+                            <strong>Meghalaya Waterfalls</strong>
+                            <span>North East India</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
     </main>
 
+    <!-- Premium Editorial Footer -->
     <footer class="site-footer">
-        <p>&copy; 2026 Incredible India. All rights reserved.</p>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="./index.html" class="nav-brand">
+                        <svg class="nav-brand-mark" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+                            <circle cx="18" cy="18" r="15.5" opacity="0.55"/>
+                            <path d="M18 5C21.5 11.5 21.5 20 18 25C14.5 20 14.5 11.5 18 5Z"/>
+                            <path d="M18 25C22 19 27.5 16.5 31 16C28.5 22 23.5 25.5 18 25Z"/>
+                            <path d="M18 25C14 19 8.5 16.5 5 16C7.5 22 12.5 25.5 18 25Z"/>
+                            <line x1="12" y1="28.5" x2="24" y2="28.5"/>
+                        </svg>
+                        <span class="nav-brand-text">
+                            <span class="nav-brand-title">Incredible India</span>
+                            <span class="nav-brand-sub">The Travel Journal</span>
+                        </span>
+                    </a>
+                    <p>A curated digital travel journal celebrating India&rsquo;s architecture, landscapes, living traditions, and timeless hospitality.</p>
+                    <div class="footer-social" aria-label="Social Media Links">
+                        <a href="https://www.instagram.com/incredibleindia/" target="_blank" rel="noopener" aria-label="Instagram">
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+                        </a>
+                        <a href="https://www.youtube.com/user/incredibleindia" target="_blank" rel="noopener" aria-label="YouTube">
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+                        </a>
+                        <a href="https://x.com/incredibleindia" target="_blank" rel="noopener" aria-label="X / Twitter">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4l11.733 16h4.267l-11.733-16zM4 20l6.768-6.768M20 4l-6.768 6.768"/></svg>
+                        </a>
+                        <a href="https://github.com/Vishvagodhani/Incredible-India" target="_blank" rel="noopener" aria-label="GitHub Repository">
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="./about.html">About India</a></li>
+                        <li><a href="#explorer">Interactive Map</a></li>
+                        <li><a href="./places.html">Destinations</a></li>
+                        <li><a href="./gallery.html">Photo Gallery</a></li>
+                        <li><a href="./travelinfo.html">Travel Info</a></li>
+                        <li><a href="./contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Popular Destinations</h4>
+                    <ul>
+                        <li><a href="./rajasthan.html">Rajasthan</a></li>
+                        <li><a href="./tamilnadu.html">Tamil Nadu</a></li>
+                        <li><a href="./madhyapradesh.html">Madhya Pradesh</a></li>
+                        <li><a href="./westbengal.html">West Bengal</a></li>
+                        <li><a href="#discovery">Kerala &amp; Backwaters</a></li>
+                        <li><a href="#discovery">Kashmir &amp; Ladakh</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Visitor Desk</h4>
+                    <ul>
+                        <li>Tourist Information Center<br>Main Road, Rajkot, Gujarat, India</li>
+                        <li><a href="mailto:travel@world.com">travel@world.com</a></li>
+                        <li><a href="tel:+919973015831">+91 99730 15831</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 Incredible India. All rights reserved.</span>
+                <span>Curated with pride &middot; Incredible India Travel Guide</span>
+            </div>
+        </div>
     </footer>
 
+    <script src="js/destinations-data.js"></script>
     <script src="js/main.js"></script>
 </body>
 </html>

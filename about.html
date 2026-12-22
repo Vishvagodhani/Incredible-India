@@ -3,23 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About - Incredible India Destinations</title>
+    <meta name="description" content="History, culture, climate information and fascinating facts about India's signature states — Rajasthan, Tamil Nadu, Madhya Pradesh, and West Bengal.">
+    <title>About Destinations — Incredible India</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header class="site-header">
-        <h1>About This Destination</h1>
-    </header>
-    
-    <nav class="main-nav">
-        <div class="nav-container">
-            <button class="mobile-toggle" aria-label="Toggle Menu">☰</button>
+    <nav class="site-nav" aria-label="Primary Navigation">
+        <div class="nav-inner">
+            <a href="./index.html" class="nav-brand" aria-label="Incredible India Home">
+                <svg class="nav-brand-mark" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+                    <circle cx="18" cy="18" r="15.5" opacity="0.55"/>
+                    <path d="M18 5C21.5 11.5 21.5 20 18 25C14.5 20 14.5 11.5 18 5Z"/>
+                    <path d="M18 25C22 19 27.5 16.5 31 16C28.5 22 23.5 25.5 18 25Z"/>
+                    <path d="M18 25C14 19 8.5 16.5 5 16C7.5 22 12.5 25.5 18 25Z"/>
+                    <line x1="12" y1="28.5" x2="24" y2="28.5"/>
+                </svg>
+                <span class="nav-brand-text">
+                    <span class="nav-brand-title">Incredible India</span>
+                    <span class="nav-brand-sub">The Travel Journal</span>
+                </span>
+            </a>
+            <button type="button" class="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false">&#9776;</button>
             <div class="nav-links">
                 <a href="./index.html">Home</a>
                 <a href="./about.html">About</a>
-                <a href="./places.html">Places</a>
+                <a href="./index.html#explorer">Explore</a>
+                <a href="./places.html">Destinations</a>
                 <a href="./gallery.html">Gallery</a>
                 <a href="./travelinfo.html">Travel Info</a>
                 <a href="./contact.html">Contact</a>
@@ -27,274 +38,319 @@
         </div>
     </nav>
 
-    <main class="container section-padding">
-        <!-- Rajasthan Section -->
-        <section class="glass-panel" style="margin-bottom: 50px;">
-            <h2 style="font-size: 2.25rem; border-bottom: 2px solid var(--saffron); padding-bottom: 10px; margin-bottom: 25px;">🏜️ Rajasthan</h2>
-            
-            <div class="grid-2">
-                <div class="glass-card" style="padding: 24px;">
-                    <h3 style="color: var(--saffron); display: flex; align-items: center; gap: 8px;">📜 History & Background</h3>
-                    <p>Rajasthan has a rich and glorious history. It was ruled by brave Rajput kings who were known for their courage, honor, and sacrifice.</p>
-                    <p>Many famous dynasties like the Sisodias, Rathores, and Kachwahas ruled this region. Historic forts and palaces were built to protect kingdoms and showcase their royal lifestyle.</p>
-                    <p>Rajasthan also played an important role in India’s freedom struggle. Today, its heritage monuments attract tourists from all over the world.</p>
+    <header class="page-hero">
+        <img class="page-hero-bg" src="images/116.jpeg" alt="Amer Fort overlooking golden hills in Rajasthan">
+        <div class="page-hero-scrim" aria-hidden="true"></div>
+        <div class="container">
+            <div class="page-hero-content">
+                <div class="breadcrumb-nav">
+                    <a href="./index.html">Home</a>
+                    <span>/</span>
+                    <span>About Destinations</span>
                 </div>
-                
-                <div class="glass-card" style="padding: 24px;">
-                    <h3 style="color: var(--green); display: flex; align-items: center; gap: 8px;">🎭 Culture & Lifestyle</h3>
-                    <p>Rajasthan has a colorful and vibrant culture. People wear traditional dresses like <strong>Ghagra-Choli</strong> and <strong>Turban</strong>.</p>
-                    <p>Folk dances such as <strong>Ghoomar</strong> and <strong>Kalbelia</strong> are very popular. Traditional music is played using instruments like dholak and sarangi.</p>
-                    <p>Rajasthan is famous for handicrafts, bandhani clothes, mirror work, and wooden and metal art.</p>
-                </div>
-                
-                <div class="glass-card" style="padding: 24px;">
-                    <h3 style="color: var(--navy-light); display: flex; align-items: center; gap: 8px; margin-bottom: 15px;">☀️ Climate Information</h3>
-                    <div class="table-wrapper" style="margin: 0;">
-                        <table class="styled-table">
-                            <thead>
-                                <tr>
-                                    <th>Season</th>
-                                    <th>Months</th>
-                                    <th>Temperature</th>
-                                    <th>Tourist Crowd</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td>Summer</td>
-                                    <td>March - June</td>
-                                    <td>30 - 40°C</td>
-                                    <td>Low</td>
-                                </tr>
-                                <tr>
-                                    <td>Monsoon</td>
-                                    <td>July - September</td>
-                                    <td>25 - 35°C</td>
-                                    <td>Medium</td>
-                                </tr>
-                                <tr>
-                                    <td>Winter</td>
-                                    <td>October - February</td>
-                                    <td>20 - 30°C</td>
-                                    <td>High</td>
-                                </tr>
-                            </tbody>
-                        </table>
+                <h1>Stories Behind the Landscapes</h1>
+                <p>Dive deeper into the royal histories, vibrant lifestyles, seasonal climates, and defining traditions of four remarkable Indian states.</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="section-pad band-ivory">
+        <div class="container">
+            <!-- Quick State Jump Nav -->
+            <div class="state-jump-bar reveal">
+                <a href="#rajasthan" class="btn-outline-dark">Rajasthan</a>
+                <a href="#tamil-nadu" class="btn-outline-dark">Tamil Nadu</a>
+                <a href="#madhya-pradesh" class="btn-outline-dark">Madhya Pradesh</a>
+                <a href="#west-bengal" class="btn-outline-dark">West Bengal</a>
+            </div>
+
+            <!-- Rajasthan Section -->
+            <section id="rajasthan" class="editorial-panel reveal">
+                <div class="about-state-banner">
+                    <div class="about-state-photo">
+                        <img src="images/42.jpg" alt="Lake Pichola and Lake Palace in Udaipur, Rajasthan" loading="lazy">
+                    </div>
+                    <div>
+                        <div class="eyebrow">North West India</div>
+                        <h2 style="margin-bottom: 12px;">Rajasthan</h2>
+                        <p>Known as the Land of Kings, Rajasthan pairs monumental sandstone fortresses and shimmering desert palaces with some of the most colorful living folk traditions in the world.</p>
+                        <div class="badge-row">
+                            <span class="badge-luxury">Pink City</span>
+                            <span class="badge-luxury badge-luxury--gold">Thar Desert</span>
+                            <span class="badge-luxury">UNESCO Forts</span>
+                        </div>
+                        <a href="./rajasthan.html" class="link-editorial">Explore Rajasthan Guide &rarr;</a>
                     </div>
                 </div>
-                
-                <div class="glass-card" style="padding: 24px;">
-                    <h3 style="color: var(--saffron-dark); display: flex; align-items: center; gap: 8px; margin-bottom: 15px;">⭐ Interesting Facts</h3>
-                    <ul style="padding-left: 20px; color: var(--text-secondary);">
-                        <li style="margin-bottom: 8px;">Jaipur is known as the <strong>Pink City</strong></li>
-                        <li style="margin-bottom: 8px;">Rajasthan has India’s largest desert – <strong>Thar Desert</strong></li>
-                        <li style="margin-bottom: 8px;">Many forts are UNESCO World Heritage Sites</li>
-                        <li style="margin-bottom: 8px;">Pushkar hosts the world-famous <strong>Camel Fair</strong></li>
-                        <li style="margin-bottom: 8px;">Rajasthan is one of the most visited tourist states in India</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
 
-        <!-- Tamil Nadu Section -->
-        <section class="glass-panel" style="margin-bottom: 50px;">
-            <h2 style="font-size: 2.25rem; border-bottom: 2px solid var(--navy-light); padding-bottom: 10px; margin-bottom: 25px;">🛕 Tamil Nadu</h2>
-            
-            <div class="grid-2">
-                <div class="glass-card" style="padding: 24px;">
-                    <h3 style="color: var(--saffron); display: flex; align-items: center; gap: 8px;">📜 History & Background</h3>
-                    <p>Tamil Nadu has one of the oldest civilizations in the world. It was ruled by famous dynasties like the Cholas, Cheras, and Pandyas.</p>
-                    <p>The state is known for its ancient temples, majestic architecture, and classical literature. Many historic temples were built more than 1,000 years ago.</p>
-                </div>
-                
-                <div class="glass-card" style="padding: 24px;">
-                    <h3 style="color: var(--green); display: flex; align-items: center; gap: 8px;">🎭 Culture & Lifestyle</h3>
-                    <p>Tamil Nadu has a rich cultural heritage. Traditional dress includes the elegant saree for women and veshti for men.</p>
-                    <p>Classical dance <strong>Bharatanatyam</strong> and Carnatic music are world-famous. Festivals like Pongal are celebrated with great joy and traditions.</p>
-                </div>
-                
-                <div class="glass-card" style="padding: 24px;">
-                    <h3 style="color: var(--navy-light); display: flex; align-items: center; gap: 8px; margin-bottom: 15px;">☀️ Climate Information</h3>
-                    <div class="table-wrapper" style="margin: 0;">
-                        <table class="styled-table">
-                            <thead>
-                                <tr>
-                                    <th>Season</th>
-                                    <th>Months</th>
-                                    <th>Temperature</th>
-                                    <th>Tourist Crowd</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td>Summer</td>
-                                    <td>March - June</td>
-                                    <td>30 - 40°C</td>
-                                    <td>Low</td>
-                                </tr>
-                                <tr>
-                                    <td>Monsoon</td>
-                                    <td>July - September</td>
-                                    <td>25 - 35°C</td>
-                                    <td>Medium</td>
-                                </tr>
-                                <tr>
-                                    <td>Winter</td>
-                                    <td>October - February</td>
-                                    <td>20 - 30°C</td>
-                                    <td>High</td>
-                                </tr>
-                            </tbody>
-                        </table>
+                <div class="grid-2">
+                    <div class="editorial-card">
+                        <h3>History &amp; Background</h3>
+                        <p>Rajasthan has a rich and glorious history. It was ruled by brave Rajput kings who were known for their courage, honor, and sacrifice.</p>
+                        <p>Many famous dynasties like the Sisodias, Rathores, and Kachwahas ruled this region. Historic forts and palaces were built to protect kingdoms and showcase their royal lifestyle.</p>
+                        <p>Rajasthan also played an important role in India&rsquo;s freedom struggle. Today, its heritage monuments attract travellers from across the globe.</p>
+                    </div>
+                    <div class="editorial-card">
+                        <h3>Culture &amp; Lifestyle</h3>
+                        <p>Rajasthan has a colorful and vibrant culture. People wear traditional dresses like <strong>Ghagra-Choli</strong> and <strong>Turban</strong>.</p>
+                        <p>Folk dances such as <strong>Ghoomar</strong> and <strong>Kalbelia</strong> are deeply celebrated. Traditional music is performed with instruments like dholak and sarangi.</p>
+                        <p>The state is renowned for handicrafts, bandhani textiles, mirror work, and finely crafted wooden and metal art.</p>
+                    </div>
+                    <div class="editorial-card">
+                        <h3>Climate Information</h3>
+                        <div class="table-wrapper" style="margin-top: 12px;">
+                            <table class="styled-table">
+                                <thead>
+                                    <tr><th>Season</th><th>Months</th><th>Temperature</th><th>Crowd</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td>Summer</td><td>March &ndash; June</td><td>30 &ndash; 40&deg;C</td><td>Low</td></tr>
+                                    <tr><td>Monsoon</td><td>July &ndash; September</td><td>25 &ndash; 35&deg;C</td><td>Medium</td></tr>
+                                    <tr><td>Winter</td><td>October &ndash; February</td><td>20 &ndash; 30&deg;C</td><td>High</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="editorial-card">
+                        <h3>Interesting Facts</h3>
+                        <ul style="padding-left: 18px; color: var(--ink-muted); line-height: 1.9;">
+                            <li>Jaipur is famously known as the <strong>Pink City</strong></li>
+                            <li>Home to India&rsquo;s largest desert &mdash; the <strong>Thar Desert</strong></li>
+                            <li>Many hill forts are UNESCO World Heritage Sites</li>
+                            <li>Pushkar hosts the world-famous <strong>Camel Fair</strong></li>
+                            <li>One of the most visited heritage states in India</li>
+                        </ul>
                     </div>
                 </div>
-                
-                <div class="glass-card" style="padding: 24px;">
-                    <h3 style="color: var(--saffron-dark); display: flex; align-items: center; gap: 8px; margin-bottom: 15px;">⭐ Interesting Facts</h3>
-                    <ul style="padding-left: 20px; color: var(--text-secondary);">
-                        <li style="margin-bottom: 8px;">Chennai is the capital of Tamil Nadu</li>
-                        <li style="margin-bottom: 8px;">Home to magnificent UNESCO heritage temples</li>
-                        <li style="margin-bottom: 8px;">Possesses the longest coastline in South India</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
+            </section>
 
-        <!-- Madhya Pradesh Section -->
-        <section class="glass-panel" style="margin-bottom: 50px;">
-            <h2 style="font-size: 2.25rem; border-bottom: 2px solid var(--green); padding-bottom: 10px; margin-bottom: 25px;">🏞️ Madhya Pradesh</h2>
-            
-            <div class="grid-2">
-                <div class="glass-card" style="padding: 24px;">
-                    <h3 style="color: var(--saffron); display: flex; align-items: center; gap: 8px;">📜 History & Background</h3>
-                    <p>Madhya Pradesh has a glorious history influenced by major dynasties like the Mauryas, Guptas, and Mughals.</p>
-                    <p>The state is globally renowned for its ancient temples, historic forts, and ancient rock-cut caves.</p>
-                </div>
-                
-                <div class="glass-card" style="padding: 24px;">
-                    <h3 style="color: var(--green); display: flex; align-items: center; gap: 8px;">🎭 Culture & Lifestyle</h3>
-                    <p>Tribal culture plays an important role in the lifestyle of Madhya Pradesh. Traditional tribal dances like Gaur and Karma are famous across the country.</p>
-                </div>
-                
-                <div class="glass-card" style="padding: 24px;">
-                    <h3 style="color: var(--navy-light); display: flex; align-items: center; gap: 8px; margin-bottom: 15px;">☀️ Climate Information</h3>
-                    <div class="table-wrapper" style="margin: 0;">
-                        <table class="styled-table">
-                            <thead>
-                                <tr>
-                                    <th>Season</th>
-                                    <th>Months</th>
-                                    <th>Temperature</th>
-                                    <th>Tourist Crowd</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td>Summer</td>
-                                    <td>March - June</td>
-                                    <td>30 - 45°C</td>
-                                    <td>Low</td>
-                                </tr>
-                                <tr>
-                                    <td>Monsoon</td>
-                                    <td>July - September</td>
-                                    <td>25 - 35°C</td>
-                                    <td>Medium</td>
-                                </tr>
-                                <tr>
-                                    <td>Winter</td>
-                                    <td>October - February</td>
-                                    <td>10 - 25°C</td>
-                                    <td>High</td>
-                                </tr>
-                            </tbody>
-                        </table>
+            <!-- Tamil Nadu Section -->
+            <section id="tamil-nadu" class="editorial-panel reveal">
+                <div class="about-state-banner">
+                    <div class="about-state-photo">
+                        <img src="images/25.jpg" alt="Historic Dravidian temple towers in Tamil Nadu" loading="lazy">
+                    </div>
+                    <div>
+                        <div class="eyebrow">South India</div>
+                        <h2 style="margin-bottom: 12px;">Tamil Nadu</h2>
+                        <p>A bastion of ancient Dravidian architecture, classical dance, Carnatic music, and coastal serenity spanning millennia of continuous literary heritage.</p>
+                        <div class="badge-row">
+                            <span class="badge-luxury">Chola Temples</span>
+                            <span class="badge-luxury badge-luxury--gold">Bharatanatyam</span>
+                            <span class="badge-luxury">Pongal Harvest</span>
+                        </div>
+                        <a href="./tamilnadu.html" class="link-editorial">Explore Tamil Nadu Guide &rarr;</a>
                     </div>
                 </div>
-                
-                <div class="glass-card" style="padding: 24px;">
-                    <h3 style="color: var(--saffron-dark); display: flex; align-items: center; gap: 8px; margin-bottom: 15px;">⭐ Interesting Facts</h3>
-                    <ul style="padding-left: 20px; color: var(--text-secondary);">
-                        <li style="margin-bottom: 8px;">Known as the "Heart of India" due to its central location</li>
-                        <li style="margin-bottom: 8px;">Famous for the stunning Khajuraho temples</li>
-                        <li style="margin-bottom: 8px;">Hosts many national parks and tiger reserves</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
 
-        <!-- West Bengal Section -->
-        <section class="glass-panel" style="margin-bottom: 50px;">
-            <h2 style="font-size: 2.25rem; border-bottom: 2px solid var(--saffron-dark); padding-bottom: 10px; margin-bottom: 25px;">🎭 West Bengal</h2>
-            
-            <div class="grid-2">
-                <div class="glass-card" style="padding: 24px;">
-                    <h3 style="color: var(--saffron); display: flex; align-items: center; gap: 8px;">📜 History & Background</h3>
-                    <p>West Bengal has a rich history of art, literature, and played a leading role in India's independence movement.</p>
-                    <p>Kolkata, its capital, was once the capital of British India before it was shifted to Delhi.</p>
-                </div>
-                
-                <div class="glass-card" style="padding: 24px;">
-                    <h3 style="color: var(--green); display: flex; align-items: center; gap: 8px;">🎭 Culture & Lifestyle</h3>
-                    <p>Durga Puja is the biggest and most grand festival celebrated in West Bengal. The local population holds a deep passion for art, music, cuisine, and literature.</p>
-                </div>
-                
-                <div class="glass-card" style="padding: 24px;">
-                    <h3 style="color: var(--navy-light); display: flex; align-items: center; gap: 8px; margin-bottom: 15px;">☀️ Climate Information</h3>
-                    <div class="table-wrapper" style="margin: 0;">
-                        <table class="styled-table">
-                            <thead>
-                                <tr>
-                                    <th>Season</th>
-                                    <th>Months</th>
-                                    <th>Temperature</th>
-                                    <th>Tourist Crowd</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td>Summer</td>
-                                    <td>March - June</td>
-                                    <td>30 - 45°C</td>
-                                    <td>Low</td>
-                                </tr>
-                                <tr>
-                                    <td>Monsoon</td>
-                                    <td>July - September</td>
-                                    <td>25 - 35°C</td>
-                                    <td>Medium</td>
-                                </tr>
-                                <tr>
-                                    <td>Winter</td>
-                                    <td>October - February</td>
-                                    <td>10 - 25°C</td>
-                                    <td>High</td>
-                                </tr>
-                            </tbody>
-                        </table>
+                <div class="grid-2">
+                    <div class="editorial-card">
+                        <h3>History &amp; Background</h3>
+                        <p>Tamil Nadu holds one of the oldest living civilizations in the world, shaped by great dynasties like the Cholas, Cheras, and Pandyas.</p>
+                        <p>The state is celebrated for its ancient temples, majestic stone architecture, and classical Tamil literature spanning more than two thousand years.</p>
+                    </div>
+                    <div class="editorial-card">
+                        <h3>Culture &amp; Lifestyle</h3>
+                        <p>Traditional dress includes the luminous silk saree for women and veshti for men.</p>
+                        <p>Classical dance <strong>Bharatanatyam</strong> and Carnatic music are revered globally, while harvest festivals like <strong>Pongal</strong> fill towns with rangoli art and warmth.</p>
+                    </div>
+                    <div class="editorial-card">
+                        <h3>Climate Information</h3>
+                        <div class="table-wrapper" style="margin-top: 12px;">
+                            <table class="styled-table">
+                                <thead>
+                                    <tr><th>Season</th><th>Months</th><th>Temperature</th><th>Crowd</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td>Summer</td><td>March &ndash; June</td><td>30 &ndash; 40&deg;C</td><td>Low</td></tr>
+                                    <tr><td>Monsoon</td><td>July &ndash; September</td><td>25 &ndash; 35&deg;C</td><td>Medium</td></tr>
+                                    <tr><td>Winter</td><td>October &ndash; February</td><td>20 &ndash; 30&deg;C</td><td>High</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="editorial-card">
+                        <h3>Interesting Facts</h3>
+                        <ul style="padding-left: 18px; color: var(--ink-muted); line-height: 1.9;">
+                            <li>Chennai is the cultural capital of Tamil Nadu</li>
+                            <li>Home to magnificent UNESCO World Heritage temples</li>
+                            <li>Boasts the longest coastline in South India</li>
+                        </ul>
                     </div>
                 </div>
-                
-                <div class="glass-card" style="padding: 24px;">
-                    <h3 style="color: var(--saffron-dark); display: flex; align-items: center; gap: 8px; margin-bottom: 15px;">⭐ Interesting Facts</h3>
-                    <ul style="padding-left: 20px; color: var(--text-secondary);">
-                        <li style="margin-bottom: 8px;">Kolkata is known as the "City of Joy"</li>
-                        <li style="margin-bottom: 8px;">Darjeeling tea is world-famous and has a GI tag</li>
-                        <li style="margin-bottom: 8px;">Home to the Sundarbans, the largest mangrove forest globally</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
+            </section>
 
-        <!-- Navigation Links -->
-        <div class="page-links">
-            <a href="./index.html" class="btn-secondary">← Back: Home</a>
-            <a href="./places.html" class="btn-primary">Next: Places →</a>
+            <!-- Madhya Pradesh Section -->
+            <section id="madhya-pradesh" class="editorial-panel reveal">
+                <div class="about-state-banner">
+                    <div class="about-state-photo">
+                        <img src="images/58.jpg" alt="Carved sandstone temples of Khajuraho, Madhya Pradesh" loading="lazy">
+                    </div>
+                    <div>
+                        <div class="eyebrow">Central India</div>
+                        <h2 style="margin-bottom: 12px;">Madhya Pradesh</h2>
+                        <p>Rightfully hailed as the Heart of India, Madhya Pradesh unites timeless temple carvings, sandstone hill citadels, emerald forests, and vibrant tribal heritage.</p>
+                        <div class="badge-row">
+                            <span class="badge-luxury">Heart of India</span>
+                            <span class="badge-luxury badge-luxury--gold">Khajuraho</span>
+                            <span class="badge-luxury">Tiger Reserves</span>
+                        </div>
+                        <a href="./madhyapradesh.html" class="link-editorial">Explore Madhya Pradesh Guide &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="grid-2">
+                    <div class="editorial-card">
+                        <h3>History &amp; Background</h3>
+                        <p>Madhya Pradesh carries a storied history shaped by major dynasties including the Mauryas, Guptas, Chandelas, and Mughals.</p>
+                        <p>The state is globally acclaimed for its ancient temples, formidable hill forts, and UNESCO-listed rock-cut caves.</p>
+                    </div>
+                    <div class="editorial-card">
+                        <h3>Culture &amp; Lifestyle</h3>
+                        <p>Indigenous tribal heritage plays a defining role in the rhythm of Madhya Pradesh. Traditional dances like <strong>Gaur</strong> and <strong>Karma</strong> are cherished across the country alongside classical arts festivals.</p>
+                    </div>
+                    <div class="editorial-card">
+                        <h3>Climate Information</h3>
+                        <div class="table-wrapper" style="margin-top: 12px;">
+                            <table class="styled-table">
+                                <thead>
+                                    <tr><th>Season</th><th>Months</th><th>Temperature</th><th>Crowd</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td>Summer</td><td>March &ndash; June</td><td>30 &ndash; 45&deg;C</td><td>Low</td></tr>
+                                    <tr><td>Monsoon</td><td>July &ndash; September</td><td>25 &ndash; 35&deg;C</td><td>Medium</td></tr>
+                                    <tr><td>Winter</td><td>October &ndash; February</td><td>10 &ndash; 25&deg;C</td><td>High</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="editorial-card">
+                        <h3>Interesting Facts</h3>
+                        <ul style="padding-left: 18px; color: var(--ink-muted); line-height: 1.9;">
+                            <li>Known as the &ldquo;Heart of India&rdquo; for its central location</li>
+                            <li>Famous for the exquisite Khajuraho temple complex</li>
+                            <li>Hosts renowned national parks and tiger reserves</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- West Bengal Section -->
+            <section id="west-bengal" class="editorial-panel reveal">
+                <div class="about-state-banner">
+                    <div class="about-state-photo">
+                        <img src="images/34.jpg" alt="Howrah Bridge over the Hooghly River, Kolkata" loading="lazy">
+                    </div>
+                    <div>
+                        <div class="eyebrow">East India</div>
+                        <h2 style="margin-bottom: 12px;">West Bengal</h2>
+                        <p>From the Himalayan mist of Darjeeling&rsquo;s tea slopes to Kolkata&rsquo;s literary grandeur and the Royal Bengal tigers of the Sundarbans, Bengal blends intellect and wild beauty.</p>
+                        <div class="badge-row">
+                            <span class="badge-luxury">City of Joy</span>
+                            <span class="badge-luxury badge-luxury--gold">Darjeeling Tea</span>
+                            <span class="badge-luxury">Sundarbans</span>
+                        </div>
+                        <a href="./westbengal.html" class="link-editorial">Explore West Bengal Guide &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="grid-2">
+                    <div class="editorial-card">
+                        <h3>History &amp; Background</h3>
+                        <p>West Bengal holds a distinguished legacy in art, poetry, and literature, and played a pioneering role in India&rsquo;s independence movement.</p>
+                        <p>Kolkata, its capital, served as the capital of British India before the seat moved to New Delhi.</p>
+                    </div>
+                    <div class="editorial-card">
+                        <h3>Culture &amp; Lifestyle</h3>
+                        <p><strong>Durga Puja</strong> is the grandest cultural festival celebrated across the state, accompanied by a passionate love for cinema, literature, music, and refined sweet-and-savory cuisine.</p>
+                    </div>
+                    <div class="editorial-card">
+                        <h3>Climate Information</h3>
+                        <div class="table-wrapper" style="margin-top: 12px;">
+                            <table class="styled-table">
+                                <thead>
+                                    <tr><th>Season</th><th>Months</th><th>Temperature</th><th>Crowd</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td>Summer</td><td>March &ndash; June</td><td>30 &ndash; 45&deg;C</td><td>Low</td></tr>
+                                    <tr><td>Monsoon</td><td>July &ndash; September</td><td>25 &ndash; 35&deg;C</td><td>Medium</td></tr>
+                                    <tr><td>Winter</td><td>October &ndash; February</td><td>10 &ndash; 25&deg;C</td><td>High</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="editorial-card">
+                        <h3>Interesting Facts</h3>
+                        <ul style="padding-left: 18px; color: var(--ink-muted); line-height: 1.9;">
+                            <li>Kolkata is affectionately called the &ldquo;City of Joy&rdquo;</li>
+                            <li>Darjeeling tea is world-famous with a protected GI tag</li>
+                            <li>Home to the Sundarbans, the planet&rsquo;s largest mangrove forest</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <div class="page-links">
+                <a href="./index.html" class="btn-outline-dark">&larr; Back: Home</a>
+                <a href="./places.html" class="btn-luxury">Next: Destinations &rarr;</a>
+            </div>
         </div>
     </main>
 
     <footer class="site-footer">
-        <p>&copy; 2026 Incredible India. All rights reserved.</p>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="./index.html" class="nav-brand">
+                        <svg class="nav-brand-mark" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+                            <circle cx="18" cy="18" r="15.5" opacity="0.55"/>
+                            <path d="M18 5C21.5 11.5 21.5 20 18 25C14.5 20 14.5 11.5 18 5Z"/>
+                            <path d="M18 25C22 19 27.5 16.5 31 16C28.5 22 23.5 25.5 18 25Z"/>
+                            <path d="M18 25C14 19 8.5 16.5 5 16C7.5 22 12.5 25.5 18 25Z"/>
+                            <line x1="12" y1="28.5" x2="24" y2="28.5"/>
+                        </svg>
+                        <span class="nav-brand-text">
+                            <span class="nav-brand-title">Incredible India</span>
+                            <span class="nav-brand-sub">The Travel Journal</span>
+                        </span>
+                    </a>
+                    <p>A curated digital travel journal celebrating India&rsquo;s architecture, landscapes, living traditions, and timeless hospitality.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="./about.html">About India</a></li>
+                        <li><a href="./index.html#explorer">Interactive Map</a></li>
+                        <li><a href="./places.html">Destinations</a></li>
+                        <li><a href="./gallery.html">Photo Gallery</a></li>
+                        <li><a href="./travelinfo.html">Travel Info</a></li>
+                        <li><a href="./contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Popular Destinations</h4>
+                    <ul>
+                        <li><a href="./rajasthan.html">Rajasthan</a></li>
+                        <li><a href="./tamilnadu.html">Tamil Nadu</a></li>
+                        <li><a href="./madhyapradesh.html">Madhya Pradesh</a></li>
+                        <li><a href="./westbengal.html">West Bengal</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Visitor Desk</h4>
+                    <ul>
+                        <li>Tourist Information Center<br>Main Road, Rajkot, Gujarat, India</li>
+                        <li><a href="mailto:travel@world.com">travel@world.com</a></li>
+                        <li><a href="tel:+919973015831">+91 99730 15831</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Incredible India. All rights reserved.</span>
+                <span>Curated with pride &middot; Incredible India Travel Guide</span>
+            </div>
+        </div>
     </footer>
 
     <script src="js/main.js"></script>

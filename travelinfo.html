@@ -3,23 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Travel Info - Incredible India Travel Tips</title>
+    <meta name="description" content="Essential travel advice, transport guides, sample one-day itinerary and smart checklist for exploring India gracefully.">
+    <title>Travel Info &amp; Tips — Incredible India</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header class="site-header">
-        <h1>Travel Information & Tips</h1>
-    </header>
-    
-    <nav class="main-nav">
-        <div class="nav-container">
-            <button class="mobile-toggle" aria-label="Toggle Menu">☰</button>
+    <nav class="site-nav" aria-label="Primary Navigation">
+        <div class="nav-inner">
+            <a href="./index.html" class="nav-brand" aria-label="Incredible India Home">
+                <svg class="nav-brand-mark" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+                    <circle cx="18" cy="18" r="15.5" opacity="0.55"/>
+                    <path d="M18 5C21.5 11.5 21.5 20 18 25C14.5 20 14.5 11.5 18 5Z"/>
+                    <path d="M18 25C22 19 27.5 16.5 31 16C28.5 22 23.5 25.5 18 25Z"/>
+                    <path d="M18 25C14 19 8.5 16.5 5 16C7.5 22 12.5 25.5 18 25Z"/>
+                    <line x1="12" y1="28.5" x2="24" y2="28.5"/>
+                </svg>
+                <span class="nav-brand-text">
+                    <span class="nav-brand-title">Incredible India</span>
+                    <span class="nav-brand-sub">The Travel Journal</span>
+                </span>
+            </a>
+            <button type="button" class="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false">&#9776;</button>
             <div class="nav-links">
                 <a href="./index.html">Home</a>
                 <a href="./about.html">About</a>
-                <a href="./places.html">Places</a>
+                <a href="./index.html#explorer">Explore</a>
+                <a href="./places.html">Destinations</a>
                 <a href="./gallery.html">Gallery</a>
                 <a href="./travelinfo.html">Travel Info</a>
                 <a href="./contact.html">Contact</a>
@@ -27,39 +38,53 @@
         </div>
     </nav>
 
-    <main class="container section-padding">
-        <div class="places-state-header">Travel Smartly</div>
-        <p style="text-align: center; margin-bottom: 40px; font-weight: 500; color: var(--text-secondary); font-size: 1.1rem;">Plan your journey smartly and enjoy a perfect trip with these resources</p>
+    <header class="page-hero">
+        <img class="page-hero-bg" src="images/149.jpg" alt="Scenic Himalayan river valley in Rishikesh">
+        <div class="page-hero-scrim" aria-hidden="true"></div>
+        <div class="container">
+            <div class="page-hero-content">
+                <div class="breadcrumb-nav">
+                    <a href="./index.html">Home</a>
+                    <span>/</span>
+                    <span>Travel Info</span>
+                </div>
+                <h1>Travel Smartly Across India</h1>
+                <p>Practical transport links, local transit etiquette, a paced sample day itinerary, and an interactive pre-departure checklist.</p>
+            </div>
+        </div>
+    </header>
 
-        <div class="glass-panel">
-            <div class="grid-2">
-                <!-- How to Reach -->
-                <div class="glass-card" style="padding: 24px;">
-                    <h3 style="color: var(--saffron); border-bottom: 1px solid var(--border-color); padding-bottom: 10px; margin-bottom: 15px; display: flex; align-items: center; gap: 8px;">✈️ How to Reach</h3>
-                    <ul style="padding-left: 20px; color: var(--text-secondary);">
-                        <li style="margin-bottom: 12px;"><strong>By Train:</strong> Regular trains connect major cities. Check the latest timetable and book tickets on the official railway portal.</li>
-                        <li style="margin-bottom: 12px;"><strong>By Bus:</strong> Government-run state transport buses and luxury private coaches operate extensively between nearby towns and metros.</li>
-                        <li style="margin-bottom: 12px;"><strong>By Air:</strong> The nearest domestic and international airport is around 20-30 km away, with taxis readily available outside.</li>
+    <main class="section-pad band-ivory">
+        <div class="container">
+            <div class="grid-2 reveal" style="margin-bottom: 40px;">
+                <div class="editorial-panel" style="margin-bottom:0;">
+                    <div class="eyebrow">Arriving</div>
+                    <h2 style="font-size:2rem; margin-bottom:16px;">How to Reach</h2>
+                    <ul style="padding-left:18px; color:var(--ink-muted); line-height:1.9;">
+                        <li><strong>By Train:</strong> Regular trains connect major cities across India&rsquo;s vast railway network. Check updated timetables and book tickets via the official railway portal.</li>
+                        <li><strong>By Bus:</strong> Government-run state transport buses and luxury private coaches operate extensively between nearby towns and metropolitan hubs.</li>
+                        <li><strong>By Air:</strong> Domestic and international airports sit roughly 20&ndash;30 km from most city centers, with prepaid taxis and airport shuttles readily available.</li>
                     </ul>
                 </div>
-                
-                <!-- Local Transport -->
-                <div class="glass-card" style="padding: 24px;">
-                    <h3 style="color: var(--green); border-bottom: 1px solid var(--border-color); padding-bottom: 10px; margin-bottom: 15px; display: flex; align-items: center; gap: 8px;">🚗 Local Transport</h3>
-                    <p style="margin-bottom: 15px;">For exploring inside destinations, you can utilize the following transit options:</p>
-                    <ul style="padding-left: 20px; color: var(--text-secondary);">
-                        <li style="margin-bottom: 8px;">Auto-rickshaws and budget cycle-rickshaws for short distances.</li>
-                        <li style="margin-bottom: 8px;">App-based taxi aggregators (like Ola and Uber) for reliable transfers.</li>
-                        <li style="margin-bottom: 8px;">Municipal and state-run city buses operating on predefined routes.</li>
-                        <li style="margin-bottom: 8px;">Rental motorbikes, scooters, or bicycles for self-paced exploration.</li>
+
+                <div class="editorial-panel" style="margin-bottom:0;">
+                    <div class="eyebrow">Getting Around</div>
+                    <h2 style="font-size:2rem; margin-bottom:16px;">Local Transport</h2>
+                    <p>When navigating inside heritage towns and metros, mix comfort with local charm:</p>
+                    <ul style="padding-left:18px; color:var(--ink-muted); line-height:1.9;">
+                        <li>Auto-rickshaws and budget cycle-rickshaws for short scenic hops.</li>
+                        <li>App-based cab aggregators (such as Ola and Uber) for transparent point-to-point rides.</li>
+                        <li>Municipal and state-run city buses operating along predefined corridors.</li>
+                        <li>Rental motorbikes, scooters, or bicycles for unhurried self-paced exploration.</li>
                     </ul>
                 </div>
             </div>
-            
-            <!-- One-Day Itinerary Table -->
-            <div class="glass-card" style="padding: 24px; margin-top: 30px;">
-                <h3 style="color: var(--navy-light); border-bottom: 1px solid var(--border-color); padding-bottom: 10px; margin-bottom: 20px; display: flex; align-items: center; gap: 8px;">🗓️ One-Day Sample Itinerary</h3>
-                <div class="table-wrapper" style="margin: 0;">
+
+            <!-- One-Day Sample Itinerary -->
+            <section class="editorial-panel reveal">
+                <div class="eyebrow">Sample Pacing</div>
+                <h2 style="font-size:2.1rem; margin-bottom:20px;">One-Day Sample Itinerary</h2>
+                <div class="table-wrapper">
                     <table class="styled-table">
                         <thead>
                             <tr>
@@ -74,66 +99,118 @@
                                 <td><strong>08:00 AM</strong></td>
                                 <td>Breakfast</td>
                                 <td>Near Hotel / Local Cafe</td>
-                                <td>Try authentic local breakfast dishes</td>
+                                <td>Try authentic local morning dishes</td>
                             </tr>
                             <tr>
                                 <td><strong>09:30 AM</strong></td>
                                 <td>Sightseeing</td>
-                                <td>City Palace & Museum</td>
-                                <td>Allow 2-3 hours for complete exploration</td>
+                                <td>City Palace &amp; Museum</td>
+                                <td>Allow 2&ndash;3 hours for complete exploration</td>
                             </tr>
                             <tr>
                                 <td><strong>01:00 PM</strong></td>
                                 <td>Lunch</td>
                                 <td>Famous Food Street / Local Diner</td>
-                                <td>Try traditional delicacies; opt for hygienic spots</td>
+                                <td>Sample regional delicacies; choose hygienic spots</td>
                             </tr>
                             <tr>
                                 <td><strong>03:00 PM</strong></td>
                                 <td>Temple Visit</td>
                                 <td>Ancient Town Temple</td>
-                                <td>Observe local customs and dress appropriately</td>
+                                <td>Observe local customs and dress modestly</td>
                             </tr>
                             <tr>
                                 <td><strong>05:00 PM</strong></td>
                                 <td>Lakeside Recreation</td>
                                 <td>Famous Waterfront / Lake</td>
-                                <td>Enjoy a boat ride and experience sunset views</td>
+                                <td>Enjoy a sunset boat ride across calm waters</td>
                             </tr>
                             <tr>
                                 <td><strong>08:00 PM</strong></td>
                                 <td>Marketplace Shopping</td>
                                 <td>Local Traditional Bazaar</td>
-                                <td>Buy authentic souvenirs and handcraft items</td>
+                                <td>Pick up authentic souvenirs and handicrafts</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
-            </div>
+            </section>
 
-            <!-- General Travel Tips -->
-            <div class="glass-card" style="padding: 24px; margin-top: 30px;">
-                <h3 style="color: var(--saffron-dark); border-bottom: 1px solid var(--border-color); padding-bottom: 10px; margin-bottom: 15px; display: flex; align-items: center; gap: 8px;">💡 General Travel Tips</h3>
-                <p style="margin-bottom: 15px;">Keep these essential tips in mind during your journey for a hassle-free vacation:</p>
-                <ol style="padding-left: 20px; color: var(--text-secondary);">
-                    <li style="margin-bottom: 10px;">Store copies of government identity cards and important travel documents securely in both print and cloud formats.</li>
-                    <li style="margin-bottom: 10px;">Always verify fares beforehand and hire certified tourism guides/authorized cab services.</li>
-                    <li style="margin-bottom: 10px;">Dress modestly and show reverence to regional customs when visiting cultural or religious places.</li>
-                    <li style="margin-bottom: 10px;">Do not litter public spaces; carry reusable water bottles and discard trash in designated waste bins.</li>
-                    <li style="margin-bottom: 10px;">Keep emergency contact information and local tourist police helpline numbers saved on your phone.</li>
-                </ol>
-            </div>
-        </div>
+            <!-- Interactive General Travel Tips Checklist -->
+            <section class="editorial-panel reveal">
+                <div class="eyebrow">Interactive Guide</div>
+                <h2 style="font-size:2.1rem; margin-bottom:10px;">General Travel Tips &amp; Checklist</h2>
+                <p style="margin-bottom:20px;">Click each essential reminder below to check it off as you prepare for your Indian journey.</p>
+                <ul class="tip-checklist">
+                    <li><input type="checkbox" id="tip-1"><span>Store copies of government identity cards and important travel documents securely in both print and cloud formats.</span></li>
+                    <li><input type="checkbox" id="tip-2"><span>Always confirm fares beforehand and hire certified tourism guides or authorized cab services.</span></li>
+                    <li><input type="checkbox" id="tip-3"><span>Dress modestly and show reverence for regional customs when entering cultural or religious sanctuaries.</span></li>
+                    <li><input type="checkbox" id="tip-4"><span>Keep public spaces clean &mdash; carry a reusable water bottle and dispose of waste in designated bins.</span></li>
+                    <li><input type="checkbox" id="tip-5"><span>Save emergency contact numbers and local tourist police helplines directly on your phone before heading out.</span></li>
+                </ul>
+            </section>
 
-        <!-- Page Links -->
-        <div class="page-links">
-            <a href="./gallery.html" class="btn-secondary">← Back: Gallery</a>
-            <a href="./contact.html" class="btn-primary">Next: Contact →</a>
+            <div class="page-links">
+                <a href="./gallery.html" class="btn-outline-dark">&larr; Back: Gallery</a>
+                <a href="./contact.html" class="btn-luxury">Next: Contact &rarr;</a>
+            </div>
         </div>
     </main>
 
     <footer class="site-footer">
-        <p>&copy; 2026 Incredible India. All rights reserved.</p>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="./index.html" class="nav-brand">
+                        <svg class="nav-brand-mark" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+                            <circle cx="18" cy="18" r="15.5" opacity="0.55"/>
+                            <path d="M18 5C21.5 11.5 21.5 20 18 25C14.5 20 14.5 11.5 18 5Z"/>
+                            <path d="M18 25C22 19 27.5 16.5 31 16C28.5 22 23.5 25.5 18 25Z"/>
+                            <path d="M18 25C14 19 8.5 16.5 5 16C7.5 22 12.5 25.5 18 25Z"/>
+                            <line x1="12" y1="28.5" x2="24" y2="28.5"/>
+                        </svg>
+                        <span class="nav-brand-text">
+                            <span class="nav-brand-title">Incredible India</span>
+                            <span class="nav-brand-sub">The Travel Journal</span>
+                        </span>
+                    </a>
+                    <p>A curated digital travel journal celebrating India&rsquo;s architecture, landscapes, living traditions, and timeless hospitality.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="./about.html">About India</a></li>
+                        <li><a href="./index.html#explorer">Interactive Map</a></li>
+                        <li><a href="./places.html">Destinations</a></li>
+                        <li><a href="./gallery.html">Photo Gallery</a></li>
+                        <li><a href="./travelinfo.html">Travel Info</a></li>
+                        <li><a href="./contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Popular Destinations</h4>
+                    <ul>
+                        <li><a href="./rajasthan.html">Rajasthan</a></li>
+                        <li><a href="./tamilnadu.html">Tamil Nadu</a></li>
+                        <li><a href="./madhyapradesh.html">Madhya Pradesh</a></li>
+                        <li><a href="./westbengal.html">West Bengal</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Visitor Desk</h4>
+                    <ul>
+                        <li>Tourist Information Center<br>Main Road, Rajkot, Gujarat, India</li>
+                        <li><a href="mailto:travel@world.com">travel@world.com</a></li>
+                        <li><a href="tel:+919973015831">+91 99730 15831</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Incredible India. All rights reserved.</span>
+                <span>Curated with pride &middot; Incredible India Travel Guide</span>
+            </div>
+        </div>
     </footer>
 
     <script src="js/main.js"></script>

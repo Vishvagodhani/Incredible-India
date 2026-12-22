@@ -1,49 +1,36 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Photo Gallery - Incredible India Destinations</title>
+    <meta name="description" content="Explore 96 curated photographs across India — historical monuments, nature, beaches, mountains, adventure, culture, wildlife, and vibrant cities.">
+    <title>Photo Gallery — Incredible India</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="css/style.css">
-    <style>
-        /* Extra styles for gallery cards in grid */
-        .gallery-grid img {
-            width: 100%;
-            height: 230px;
-            object-fit: cover;
-            transition: transform var(--transition-normal);
-        }
-        .gallery-grid .glass-card {
-            display: flex;
-            flex-direction: column;
-            height: 100%;
-        }
-        .gallery-grid .card-body {
-            padding: 15px;
-            text-align: center;
-            margin-top: auto;
-        }
-        .gallery-grid h5 {
-            font-size: 1.05rem;
-            margin: 0;
-            color: var(--navy-light);
-        }
-    </style>
 </head>
 <body>
-    <header class="site-header">
-        <h1>Photo & Media Gallery</h1>
-    </header>
-    
-    <nav class="main-nav">
-        <div class="nav-container">
-            <button class="mobile-toggle" aria-label="Toggle Menu">☰</button>
+    <nav class="site-nav" aria-label="Primary Navigation">
+        <div class="nav-inner">
+            <a href="./index.html" class="nav-brand" aria-label="Incredible India Home">
+                <svg class="nav-brand-mark" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+                    <circle cx="18" cy="18" r="15.5" opacity="0.55"/>
+                    <path d="M18 5C21.5 11.5 21.5 20 18 25C14.5 20 14.5 11.5 18 5Z"/>
+                    <path d="M18 25C22 19 27.5 16.5 31 16C28.5 22 23.5 25.5 18 25Z"/>
+                    <path d="M18 25C14 19 8.5 16.5 5 16C7.5 22 12.5 25.5 18 25Z"/>
+                    <line x1="12" y1="28.5" x2="24" y2="28.5"/>
+                </svg>
+                <span class="nav-brand-text">
+                    <span class="nav-brand-title">Incredible India</span>
+                    <span class="nav-brand-sub">The Travel Journal</span>
+                </span>
+            </a>
+            <button type="button" class="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false">&#9776;</button>
             <div class="nav-links">
-                <a href="./home.html">Home</a>
+                <a href="./index.html">Home</a>
                 <a href="./about.html">About</a>
-                <a href="./places.html">Places</a>
+                <a href="./index.html#explorer">Explore</a>
+                <a href="./places.html">Destinations</a>
                 <a href="./gallery.html">Gallery</a>
                 <a href="./travelinfo.html">Travel Info</a>
                 <a href="./contact.html">Contact</a>
@@ -51,434 +38,208 @@
         </div>
     </nav>
 
-    <main class="container section-padding">
-        <!-- Interactive Category Filter Tabs -->
-        <div class="filter-tabs">
-            <button class="filter-tab-btn active" data-filter="all">All Places</button>
-            <button class="filter-tab-btn" data-filter="historical">Historical Places</button>
-            <button class="filter-tab-btn" data-filter="nature">Nature</button>
-            <button class="filter-tab-btn" data-filter="beaches">Beaches</button>
-            <button class="filter-tab-btn" data-filter="mountains">Mountains</button>
-            <button class="filter-tab-btn" data-filter="adventure">Adventure</button>
-            <button class="filter-tab-btn" data-filter="culture">Culture & Festivals</button>
-            <button class="filter-tab-btn" data-filter="wildlife">Wildlife</button>
-            <button class="filter-tab-btn" data-filter="cities">Cities</button>
+    <header class="page-hero">
+        <img class="page-hero-bg" src="images/112.jpg" alt="Sunset over emerald waterfalls in Meghalaya">
+        <div class="page-hero-scrim" aria-hidden="true"></div>
+        <div class="container">
+            <div class="page-hero-content">
+                <div class="breadcrumb-nav">
+                    <a href="./index.html">Home</a>
+                    <span>/</span>
+                    <span>Photo Gallery</span>
+                </div>
+                <h1>Visual Archive of India</h1>
+                <p>Browse 96 photographs spanning ancient architecture, misty highlands, sunlit coastlines, wild sanctuaries, festivals, and storied cities.</p>
+            </div>
         </div>
+    </header>
 
-        <!-- Unified Gallery Grid -->
-        <div class="gallery-grid">
-            
-            <!-- HISTORICAL PLACES -->
-            <div class="gallery-item historical glass-card">
-                <img src="images/113.jpg" alt="Taj Mahal">
-                <div class="card-body"><h5>Taj Mahal</h5></div>
-            </div>
-            <div class="gallery-item historical glass-card">
-                <img src="images/114.avif" alt="Red Fort">
-                <div class="card-body"><h5>Red Fort</h5></div>
-            </div>
-            <div class="gallery-item historical glass-card">
-                <img src="images/115.avif" alt="Hawa Mahal">
-                <div class="card-body"><h5>Hawa Mahal</h5></div>
-            </div>
-            <div class="gallery-item historical glass-card">
-                <img src="images/116.jpeg" alt="Amer Fort">
-                <div class="card-body"><h5>Amer Fort</h5></div>
-            </div>
-            <div class="gallery-item historical glass-card">
-                <img src="images/117.jpeg" alt="Qutub Minar">
-                <div class="card-body"><h5>Qutub Minar</h5></div>
-            </div>
-            <div class="gallery-item historical glass-card">
-                <img src="images/118.avif" alt="Konark Sun Temple">
-                <div class="card-body"><h5>Konark Sun Temple</h5></div>
-            </div>
-            <div class="gallery-item historical glass-card">
-                <img src="images/119.jpg" alt="Hampi">
-                <div class="card-body"><h5>Hampi</h5></div>
-            </div>
-            <div class="gallery-item historical glass-card">
-                <img src="images/120.webp" alt="Gateway of India">
-                <div class="card-body"><h5>Gateway of India</h5></div>
-            </div>
-            <div class="gallery-item historical glass-card">
-                <img src="images/121.jpg" alt="Ajanta Caves">
-                <div class="card-body"><h5>Ajanta Caves</h5></div>
-            </div>
-            <div class="gallery-item historical glass-card">
-                <img src="images/122.jpg" alt="Ellora Caves">
-                <div class="card-body"><h5>Ellora Caves</h5></div>
-            </div>
-            <div class="gallery-item historical glass-card">
-                <img src="images/123.webp" alt="Mysore Palace">
-                <div class="card-body"><h5>Mysore Palace</h5></div>
-            </div>
-            <div class="gallery-item historical glass-card">
-                <img src="images/124.jpg" alt="Victoria Memorial">
-                <div class="card-body"><h5>Victoria Memorial</h5></div>
+    <main class="section-pad band-ivory">
+        <div class="container">
+            <div class="gallery-controls">
+                <div class="gallery-search-wrap">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                    <input type="search" id="gallery-search" placeholder="Search Taj Mahal, Munnar, Hampi, Goa..." aria-label="Search photographs">
+                </div>
+
+                <div class="filter-tabs" role="tablist" aria-label="Filter gallery by category">
+                    <button type="button" class="filter-tab-btn active" data-filter="all">All Places</button>
+                    <button type="button" class="filter-tab-btn" data-filter="historical">Historical Places</button>
+                    <button type="button" class="filter-tab-btn" data-filter="nature">Nature</button>
+                    <button type="button" class="filter-tab-btn" data-filter="beaches">Beaches</button>
+                    <button type="button" class="filter-tab-btn" data-filter="mountains">Mountains</button>
+                    <button type="button" class="filter-tab-btn" data-filter="adventure">Adventure</button>
+                    <button type="button" class="filter-tab-btn" data-filter="culture">Culture &amp; Festivals</button>
+                    <button type="button" class="filter-tab-btn" data-filter="wildlife">Wildlife</button>
+                    <button type="button" class="filter-tab-btn" data-filter="cities">Cities</button>
+                </div>
+
+                <div id="gallery-count" class="gallery-count" aria-live="polite">Showing 96 photographs</div>
             </div>
 
-            <!-- NATURE -->
-            <div class="gallery-item nature glass-card">
-                <img src="images/101.jpg" alt="Munnar">
-                <div class="card-body"><h5>Munnar</h5></div>
-            </div>
-            <div class="gallery-item nature glass-card">
-                <img src="images/102.jpg" alt="Valley of Flowers">
-                <div class="card-body"><h5>Valley of Flowers</h5></div>
-            </div>
-            <div class="gallery-item nature glass-card">
-                <img src="images/103.jpg" alt="Coorg">
-                <div class="card-body"><h5>Coorg</h5></div>
-            </div>
-            <div class="gallery-item nature glass-card">
-                <img src="images/104.jpg" alt="Sundarbans">
-                <div class="card-body"><h5>Sundarbans</h5></div>
-            </div>
-            <div class="gallery-item nature glass-card">
-                <img src="images/105.avif" alt="Cherrapunji">
-                <div class="card-body"><h5>Cherrapunji</h5></div>
-            </div>
-            <div class="gallery-item nature glass-card">
-                <img src="images/106.jpg" alt="Tawang">
-                <div class="card-body"><h5>Tawang</h5></div>
-            </div>
-            <div class="gallery-item nature glass-card">
-                <img src="images/107.jpg" alt="Spiti Valley">
-                <div class="card-body"><h5>Spiti Valley</h5></div>
-            </div>
-            <div class="gallery-item nature glass-card">
-                <img src="images/108.avif" alt="Kodaikanal">
-                <div class="card-body"><h5>Kodaikanal</h5></div>
-            </div>
-            <div class="gallery-item nature glass-card">
-                <img src="images/109.jpeg" alt="Alleppey">
-                <div class="card-body"><h5>Alleppey</h5></div>
-            </div>
-            <div class="gallery-item nature glass-card">
-                <img src="images/110.avif" alt="Mount Abu">
-                <div class="card-body"><h5>Mount Abu</h5></div>
-            </div>
-            <div class="gallery-item nature glass-card">
-                <img src="images/111.jpg" alt="Nainital">
-                <div class="card-body"><h5>Nainital</h5></div>
-            </div>
-            <div class="gallery-item nature glass-card">
-                <img src="images/112.jpg" alt="Meghalaya">
-                <div class="card-body"><h5>Meghalaya</h5></div>
-            </div>
-
-            <!-- BEACHES -->
-            <div class="gallery-item beaches glass-card">
-                <img src="images/125.jpg" alt="Goa">
-                <div class="card-body"><h5>Goa</h5></div>
-            </div>
-            <div class="gallery-item beaches glass-card">
-                <img src="images/126.webp" alt="Radhanagar Beach">
-                <div class="card-body"><h5>Radhanagar Beach</h5></div>
-            </div>
-            <div class="gallery-item beaches glass-card">
-                <img src="images/127.jpg" alt="Kovalam">
-                <div class="card-body"><h5>Kovalam</h5></div>
-            </div>
-            <div class="gallery-item beaches glass-card">
-                <img src="images/128.avif" alt="Puri">
-                <div class="card-body"><h5>Puri</h5></div>
-            </div>
-            <div class="gallery-item beaches glass-card">
-                <img src="images/129.jpg" alt="Gokarna">
-                <div class="card-body"><h5>Gokarna</h5></div>
-            </div>
-            <div class="gallery-item beaches glass-card">
-                <img src="images/130.jpg" alt="Varkala">
-                <div class="card-body"><h5>Varkala</h5></div>
-            </div>
-            <div class="gallery-item beaches glass-card">
-                <img src="images/131.jpg" alt="Marina Beach">
-                <div class="card-body"><h5>Marina Beach</h5></div>
-            </div>
-            <div class="gallery-item beaches glass-card">
-                <img src="images/132.jpg" alt="Tarkarli">
-                <div class="card-body"><h5>Tarkarli</h5></div>
-            </div>
-            <div class="gallery-item beaches glass-card">
-                <img src="images/133.jpg" alt="Digha">
-                <div class="card-body"><h5>Digha</h5></div>
-            </div>
-            <div class="gallery-item beaches glass-card">
-                <img src="images/134.jpg" alt="Alibaug">
-                <div class="card-body"><h5>Alibaug</h5></div>
-            </div>
-            <div class="gallery-item beaches glass-card">
-                <img src="images/135.jpg" alt="Mandarmani">
-                <div class="card-body"><h5>Mandarmani</h5></div>
-            </div>
-            <div class="gallery-item beaches glass-card">
-                <img src="images/136.jpeg" alt="Mahabalipuram">
-                <div class="card-body"><h5>Mahabalipuram</h5></div>
-            </div>
-
-            <!-- MOUNTAINS -->
-            <div class="gallery-item mountains glass-card">
-                <img src="images/137.jpg" alt="Manali">
-                <div class="card-body"><h5>Manali</h5></div>
-            </div>
-            <div class="gallery-item mountains glass-card">
-                <img src="images/138.jpg" alt="Leh">
-                <div class="card-body"><h5>Leh</h5></div>
-            </div>
-            <div class="gallery-item mountains glass-card">
-                <img src="images/139.jpg" alt="Darjeeling">
-                <div class="card-body"><h5>Darjeeling</h5></div>
-            </div>
-            <div class="gallery-item mountains glass-card">
-                <img src="images/140.webp" alt="Ooty">
-                <div class="card-body"><h5>Ooty</h5></div>
-            </div>
-            <div class="gallery-item mountains glass-card">
-                <img src="images/141.cms" alt="Shimla">
-                <div class="card-body"><h5>Shimla</h5></div>
-            </div>
-            <div class="gallery-item mountains glass-card">
-                <img src="images/142.webp" alt="Nainital">
-                <div class="card-body"><h5>Nainital</h5></div>
-            </div>
-            <div class="gallery-item mountains glass-card">
-                <img src="images/143.jpg" alt="Auli">
-                <div class="card-body"><h5>Auli</h5></div>
-            </div>
-            <div class="gallery-item mountains glass-card">
-                <img src="images/144.jpg" alt="Gangtok">
-                <div class="card-body"><h5>Gangtok</h5></div>
-            </div>
-            <div class="gallery-item mountains glass-card">
-                <img src="images/145.jpg" alt="Kodaikanal">
-                <div class="card-body"><h5>Kodaikanal</h5></div>
-            </div>
-            <div class="gallery-item mountains glass-card">
-                <img src="images/146.avif" alt="Mount Abu">
-                <div class="card-body"><h5>Mount Abu</h5></div>
-            </div>
-            <div class="gallery-item mountains glass-card">
-                <img src="images/147.jpg" alt="Tawang">
-                <div class="card-body"><h5>Tawang</h5></div>
-            </div>
-            <div class="gallery-item mountains glass-card">
-                <img src="images/148.jpg" alt="Spiti Valley">
-                <div class="card-body"><h5>Spiti Valley</h5></div>
+            <div class="gallery-grid">
+                <article class="gallery-item historical"><img src="images/113.jpg" alt="Taj Mahal" loading="lazy"><div class="card-body"><h5>Taj Mahal</h5><span class="card-cat">Historical</span></div></article>
+                <article class="gallery-item historical"><img src="images/114.avif" alt="Red Fort" loading="lazy"><div class="card-body"><h5>Red Fort</h5><span class="card-cat">Historical</span></div></article>
+                <article class="gallery-item historical"><img src="images/115.avif" alt="Hawa Mahal" loading="lazy"><div class="card-body"><h5>Hawa Mahal</h5><span class="card-cat">Historical</span></div></article>
+                <article class="gallery-item historical"><img src="images/116.jpeg" alt="Amer Fort" loading="lazy"><div class="card-body"><h5>Amer Fort</h5><span class="card-cat">Historical</span></div></article>
+                <article class="gallery-item historical"><img src="images/117.jpeg" alt="Qutub Minar" loading="lazy"><div class="card-body"><h5>Qutub Minar</h5><span class="card-cat">Historical</span></div></article>
+                <article class="gallery-item historical"><img src="images/118.avif" alt="Konark Sun Temple" loading="lazy"><div class="card-body"><h5>Konark Sun Temple</h5><span class="card-cat">Historical</span></div></article>
+                <article class="gallery-item historical"><img src="images/119.jpg" alt="Hampi" loading="lazy"><div class="card-body"><h5>Hampi</h5><span class="card-cat">Historical</span></div></article>
+                <article class="gallery-item historical"><img src="images/120.webp" alt="Gateway of India" loading="lazy"><div class="card-body"><h5>Gateway of India</h5><span class="card-cat">Historical</span></div></article>
+                <article class="gallery-item historical"><img src="images/121.jpg" alt="Ajanta Caves" loading="lazy"><div class="card-body"><h5>Ajanta Caves</h5><span class="card-cat">Historical</span></div></article>
+                <article class="gallery-item historical"><img src="images/122.jpg" alt="Ellora Caves" loading="lazy"><div class="card-body"><h5>Ellora Caves</h5><span class="card-cat">Historical</span></div></article>
+                <article class="gallery-item historical"><img src="images/123.webp" alt="Mysore Palace" loading="lazy"><div class="card-body"><h5>Mysore Palace</h5><span class="card-cat">Historical</span></div></article>
+                <article class="gallery-item historical"><img src="images/124.jpg" alt="Victoria Memorial" loading="lazy"><div class="card-body"><h5>Victoria Memorial</h5><span class="card-cat">Historical</span></div></article>
+                <article class="gallery-item nature"><img src="images/101.jpg" alt="Munnar" loading="lazy"><div class="card-body"><h5>Munnar</h5><span class="card-cat">Nature</span></div></article>
+                <article class="gallery-item nature"><img src="images/102.jpg" alt="Valley of Flowers" loading="lazy"><div class="card-body"><h5>Valley of Flowers</h5><span class="card-cat">Nature</span></div></article>
+                <article class="gallery-item nature"><img src="images/103.jpg" alt="Coorg" loading="lazy"><div class="card-body"><h5>Coorg</h5><span class="card-cat">Nature</span></div></article>
+                <article class="gallery-item nature"><img src="images/104.jpg" alt="Sundarbans" loading="lazy"><div class="card-body"><h5>Sundarbans</h5><span class="card-cat">Nature</span></div></article>
+                <article class="gallery-item nature"><img src="images/105.avif" alt="Cherrapunji" loading="lazy"><div class="card-body"><h5>Cherrapunji</h5><span class="card-cat">Nature</span></div></article>
+                <article class="gallery-item nature"><img src="images/106.jpg" alt="Tawang" loading="lazy"><div class="card-body"><h5>Tawang</h5><span class="card-cat">Nature</span></div></article>
+                <article class="gallery-item nature"><img src="images/107.jpg" alt="Spiti Valley" loading="lazy"><div class="card-body"><h5>Spiti Valley</h5><span class="card-cat">Nature</span></div></article>
+                <article class="gallery-item nature"><img src="images/108.avif" alt="Kodaikanal" loading="lazy"><div class="card-body"><h5>Kodaikanal</h5><span class="card-cat">Nature</span></div></article>
+                <article class="gallery-item nature"><img src="images/109.jpeg" alt="Alleppey" loading="lazy"><div class="card-body"><h5>Alleppey</h5><span class="card-cat">Nature</span></div></article>
+                <article class="gallery-item nature"><img src="images/110.avif" alt="Mount Abu" loading="lazy"><div class="card-body"><h5>Mount Abu</h5><span class="card-cat">Nature</span></div></article>
+                <article class="gallery-item nature"><img src="images/111.jpg" alt="Nainital" loading="lazy"><div class="card-body"><h5>Nainital</h5><span class="card-cat">Nature</span></div></article>
+                <article class="gallery-item nature"><img src="images/112.jpg" alt="Meghalaya" loading="lazy"><div class="card-body"><h5>Meghalaya</h5><span class="card-cat">Nature</span></div></article>
+                <article class="gallery-item beaches"><img src="images/125.jpg" alt="Goa" loading="lazy"><div class="card-body"><h5>Goa</h5><span class="card-cat">Beaches</span></div></article>
+                <article class="gallery-item beaches"><img src="images/126.webp" alt="Radhanagar Beach" loading="lazy"><div class="card-body"><h5>Radhanagar Beach</h5><span class="card-cat">Beaches</span></div></article>
+                <article class="gallery-item beaches"><img src="images/127.jpg" alt="Kovalam" loading="lazy"><div class="card-body"><h5>Kovalam</h5><span class="card-cat">Beaches</span></div></article>
+                <article class="gallery-item beaches"><img src="images/128.avif" alt="Puri" loading="lazy"><div class="card-body"><h5>Puri</h5><span class="card-cat">Beaches</span></div></article>
+                <article class="gallery-item beaches"><img src="images/129.jpg" alt="Gokarna" loading="lazy"><div class="card-body"><h5>Gokarna</h5><span class="card-cat">Beaches</span></div></article>
+                <article class="gallery-item beaches"><img src="images/130.jpg" alt="Varkala" loading="lazy"><div class="card-body"><h5>Varkala</h5><span class="card-cat">Beaches</span></div></article>
+                <article class="gallery-item beaches"><img src="images/131.jpg" alt="Marina Beach" loading="lazy"><div class="card-body"><h5>Marina Beach</h5><span class="card-cat">Beaches</span></div></article>
+                <article class="gallery-item beaches"><img src="images/132.jpg" alt="Tarkarli" loading="lazy"><div class="card-body"><h5>Tarkarli</h5><span class="card-cat">Beaches</span></div></article>
+                <article class="gallery-item beaches"><img src="images/133.jpg" alt="Digha" loading="lazy"><div class="card-body"><h5>Digha</h5><span class="card-cat">Beaches</span></div></article>
+                <article class="gallery-item beaches"><img src="images/134.jpg" alt="Alibaug" loading="lazy"><div class="card-body"><h5>Alibaug</h5><span class="card-cat">Beaches</span></div></article>
+                <article class="gallery-item beaches"><img src="images/135.jpg" alt="Mandarmani" loading="lazy"><div class="card-body"><h5>Mandarmani</h5><span class="card-cat">Beaches</span></div></article>
+                <article class="gallery-item beaches"><img src="images/136.jpeg" alt="Mahabalipuram" loading="lazy"><div class="card-body"><h5>Mahabalipuram</h5><span class="card-cat">Beaches</span></div></article>
+                <article class="gallery-item mountains"><img src="images/137.jpg" alt="Manali" loading="lazy"><div class="card-body"><h5>Manali</h5><span class="card-cat">Mountains</span></div></article>
+                <article class="gallery-item mountains"><img src="images/138.jpg" alt="Leh" loading="lazy"><div class="card-body"><h5>Leh</h5><span class="card-cat">Mountains</span></div></article>
+                <article class="gallery-item mountains"><img src="images/139.jpg" alt="Darjeeling" loading="lazy"><div class="card-body"><h5>Darjeeling</h5><span class="card-cat">Mountains</span></div></article>
+                <article class="gallery-item mountains"><img src="images/140.webp" alt="Ooty" loading="lazy"><div class="card-body"><h5>Ooty</h5><span class="card-cat">Mountains</span></div></article>
+                <article class="gallery-item mountains"><img src="images/141.avif" alt="Shimla" loading="lazy"><div class="card-body"><h5>Shimla</h5><span class="card-cat">Mountains</span></div></article>
+                <article class="gallery-item mountains"><img src="images/142.webp" alt="Nainital" loading="lazy"><div class="card-body"><h5>Nainital</h5><span class="card-cat">Mountains</span></div></article>
+                <article class="gallery-item mountains"><img src="images/143.jpg" alt="Auli" loading="lazy"><div class="card-body"><h5>Auli</h5><span class="card-cat">Mountains</span></div></article>
+                <article class="gallery-item mountains"><img src="images/144.jpg" alt="Gangtok" loading="lazy"><div class="card-body"><h5>Gangtok</h5><span class="card-cat">Mountains</span></div></article>
+                <article class="gallery-item mountains"><img src="images/145.jpg" alt="Kodaikanal" loading="lazy"><div class="card-body"><h5>Kodaikanal</h5><span class="card-cat">Mountains</span></div></article>
+                <article class="gallery-item mountains"><img src="images/146.avif" alt="Mount Abu" loading="lazy"><div class="card-body"><h5>Mount Abu</h5><span class="card-cat">Mountains</span></div></article>
+                <article class="gallery-item mountains"><img src="images/147.jpg" alt="Tawang" loading="lazy"><div class="card-body"><h5>Tawang</h5><span class="card-cat">Mountains</span></div></article>
+                <article class="gallery-item mountains"><img src="images/148.jpg" alt="Spiti Valley" loading="lazy"><div class="card-body"><h5>Spiti Valley</h5><span class="card-cat">Mountains</span></div></article>
+                <article class="gallery-item adventure"><img src="images/149.jpg" alt="Rishikesh" loading="lazy"><div class="card-body"><h5>Rishikesh</h5><span class="card-cat">Adventure</span></div></article>
+                <article class="gallery-item adventure"><img src="images/150.webp" alt="Bir Billing" loading="lazy"><div class="card-body"><h5>Bir Billing</h5><span class="card-cat">Adventure</span></div></article>
+                <article class="gallery-item adventure"><img src="images/151.avif" alt="Auli" loading="lazy"><div class="card-body"><h5>Auli</h5><span class="card-cat">Adventure</span></div></article>
+                <article class="gallery-item adventure"><img src="images/152.jpg" alt="Andaman & Nicobar Islands" loading="lazy"><div class="card-body"><h5>Andaman & Nicobar Islands</h5><span class="card-cat">Adventure</span></div></article>
+                <article class="gallery-item adventure"><img src="images/153.jpg" alt="Ladakh" loading="lazy"><div class="card-body"><h5>Ladakh</h5><span class="card-cat">Adventure</span></div></article>
+                <article class="gallery-item adventure"><img src="images/154.jpg" alt="Meghalaya" loading="lazy"><div class="card-body"><h5>Meghalaya</h5><span class="card-cat">Adventure</span></div></article>
+                <article class="gallery-item adventure"><img src="images/155.jpg" alt="Coorg" loading="lazy"><div class="card-body"><h5>Coorg</h5><span class="card-cat">Adventure</span></div></article>
+                <article class="gallery-item adventure"><img src="images/156.jpg" alt="Jaisalmer" loading="lazy"><div class="card-body"><h5>Jaisalmer</h5><span class="card-cat">Adventure</span></div></article>
+                <article class="gallery-item adventure"><img src="images/157.jpg" alt="Dandeli" loading="lazy"><div class="card-body"><h5>Dandeli</h5><span class="card-cat">Adventure</span></div></article>
+                <article class="gallery-item adventure"><img src="images/158.jpg" alt="Ziro Valley" loading="lazy"><div class="card-body"><h5>Ziro Valley</h5><span class="card-cat">Adventure</span></div></article>
+                <article class="gallery-item adventure"><img src="images/159.jpg" alt="Sikkim" loading="lazy"><div class="card-body"><h5>Sikkim</h5><span class="card-cat">Adventure</span></div></article>
+                <article class="gallery-item adventure"><img src="images/160.jpg" alt="McLeodganj" loading="lazy"><div class="card-body"><h5>McLeodganj</h5><span class="card-cat">Adventure</span></div></article>
+                <article class="gallery-item culture"><img src="images/161.jpg" alt="Varanasi" loading="lazy"><div class="card-body"><h5>Varanasi</h5><span class="card-cat">Culture</span></div></article>
+                <article class="gallery-item culture"><img src="images/162.jpg" alt="Jaipur" loading="lazy"><div class="card-body"><h5>Jaipur</h5><span class="card-cat">Culture</span></div></article>
+                <article class="gallery-item culture"><img src="images/163.jpg" alt="Ahmedabad" loading="lazy"><div class="card-body"><h5>Ahmedabad</h5><span class="card-cat">Culture</span></div></article>
+                <article class="gallery-item culture"><img src="images/164.jpg" alt="Kolkata" loading="lazy"><div class="card-body"><h5>Kolkata</h5><span class="card-cat">Culture</span></div></article>
+                <article class="gallery-item culture"><img src="images/165.avif" alt="Amritsar" loading="lazy"><div class="card-body"><h5>Amritsar</h5><span class="card-cat">Culture</span></div></article>
+                <article class="gallery-item culture"><img src="images/166.jpg" alt="Madurai" loading="lazy"><div class="card-body"><h5>Madurai</h5><span class="card-cat">Culture</span></div></article>
+                <article class="gallery-item culture"><img src="images/167.jpg" alt="Puri" loading="lazy"><div class="card-body"><h5>Puri</h5><span class="card-cat">Culture</span></div></article>
+                <article class="gallery-item culture"><img src="images/168.avif" alt="Pushkar" loading="lazy"><div class="card-body"><h5>Pushkar</h5><span class="card-cat">Culture</span></div></article>
+                <article class="gallery-item culture"><img src="images/169.webp" alt="Thrissur" loading="lazy"><div class="card-body"><h5>Thrissur</h5><span class="card-cat">Culture</span></div></article>
+                <article class="gallery-item culture"><img src="images/170.jpg" alt="Mysuru" loading="lazy"><div class="card-body"><h5>Mysuru</h5><span class="card-cat">Culture</span></div></article>
+                <article class="gallery-item culture"><img src="images/171.avif" alt="Udaipur" loading="lazy"><div class="card-body"><h5>Udaipur</h5><span class="card-cat">Culture</span></div></article>
+                <article class="gallery-item culture"><img src="images/172.jpg" alt="Rann of Kutch" loading="lazy"><div class="card-body"><h5>Rann of Kutch</h5><span class="card-cat">Culture</span></div></article>
+                <article class="gallery-item wildlife"><img src="images/173.jpg" alt="Jim Corbett National Park" loading="lazy"><div class="card-body"><h5>Jim Corbett National Park</h5><span class="card-cat">Wildlife</span></div></article>
+                <article class="gallery-item wildlife"><img src="images/174.jpg" alt="Ranthambore National Park" loading="lazy"><div class="card-body"><h5>Ranthambore National Park</h5><span class="card-cat">Wildlife</span></div></article>
+                <article class="gallery-item wildlife"><img src="images/175.jpg" alt="Kaziranga National Park" loading="lazy"><div class="card-body"><h5>Kaziranga National Park</h5><span class="card-cat">Wildlife</span></div></article>
+                <article class="gallery-item wildlife"><img src="images/176.jpeg" alt="Gir National Park" loading="lazy"><div class="card-body"><h5>Gir National Park</h5><span class="card-cat">Wildlife</span></div></article>
+                <article class="gallery-item wildlife"><img src="images/177.avif" alt="Bandhavgarh National Park" loading="lazy"><div class="card-body"><h5>Bandhavgarh National Park</h5><span class="card-cat">Wildlife</span></div></article>
+                <article class="gallery-item wildlife"><img src="images/178.webp" alt="Kanha National Park" loading="lazy"><div class="card-body"><h5>Kanha National Park</h5><span class="card-cat">Wildlife</span></div></article>
+                <article class="gallery-item wildlife"><img src="images/179.jpg" alt="Tadoba National Park" loading="lazy"><div class="card-body"><h5>Tadoba National Park</h5><span class="card-cat">Wildlife</span></div></article>
+                <article class="gallery-item wildlife"><img src="images/180.jpg" alt="Sundarbans National Park" loading="lazy"><div class="card-body"><h5>Sundarbans National Park</h5><span class="card-cat">Wildlife</span></div></article>
+                <article class="gallery-item wildlife"><img src="images/181.jpg" alt="Periyar National Park" loading="lazy"><div class="card-body"><h5>Periyar National Park</h5><span class="card-cat">Wildlife</span></div></article>
+                <article class="gallery-item wildlife"><img src="images/182.jpg" alt="Hemis National Park" loading="lazy"><div class="card-body"><h5>Hemis National Park</h5><span class="card-cat">Wildlife</span></div></article>
+                <article class="gallery-item wildlife"><img src="images/183.jpg" alt="Manas National Park" loading="lazy"><div class="card-body"><h5>Manas National Park</h5><span class="card-cat">Wildlife</span></div></article>
+                <article class="gallery-item wildlife"><img src="images/184.jpg" alt="Nagarhole National Park" loading="lazy"><div class="card-body"><h5>Nagarhole National Park</h5><span class="card-cat">Wildlife</span></div></article>
+                <article class="gallery-item cities"><img src="images/185.jpg" alt="Mumbai" loading="lazy"><div class="card-body"><h5>Mumbai</h5><span class="card-cat">Cities</span></div></article>
+                <article class="gallery-item cities"><img src="images/186.jpg" alt="Delhi" loading="lazy"><div class="card-body"><h5>Delhi</h5><span class="card-cat">Cities</span></div></article>
+                <article class="gallery-item cities"><img src="images/187.webp" alt="Bengaluru" loading="lazy"><div class="card-body"><h5>Bengaluru</h5><span class="card-cat">Cities</span></div></article>
+                <article class="gallery-item cities"><img src="images/188.jpg" alt="Hyderabad" loading="lazy"><div class="card-body"><h5>Hyderabad</h5><span class="card-cat">Cities</span></div></article>
+                <article class="gallery-item cities"><img src="images/189.jpg" alt="Chennai" loading="lazy"><div class="card-body"><h5>Chennai</h5><span class="card-cat">Cities</span></div></article>
+                <article class="gallery-item cities"><img src="images/190.jpg" alt="Kolkata" loading="lazy"><div class="card-body"><h5>Kolkata</h5><span class="card-cat">Cities</span></div></article>
+                <article class="gallery-item cities"><img src="images/191.jpg" alt="Ahmedabad" loading="lazy"><div class="card-body"><h5>Ahmedabad</h5><span class="card-cat">Cities</span></div></article>
+                <article class="gallery-item cities"><img src="images/192.jpg" alt="Jaipur" loading="lazy"><div class="card-body"><h5>Jaipur</h5><span class="card-cat">Cities</span></div></article>
+                <article class="gallery-item cities"><img src="images/193.jpg" alt="Pune" loading="lazy"><div class="card-body"><h5>Pune</h5><span class="card-cat">Cities</span></div></article>
+                <article class="gallery-item cities"><img src="images/194.jpg" alt="Surat" loading="lazy"><div class="card-body"><h5>Surat</h5><span class="card-cat">Cities</span></div></article>
+                <article class="gallery-item cities"><img src="images/195.jpg" alt="Lucknow" loading="lazy"><div class="card-body"><h5>Lucknow</h5><span class="card-cat">Cities</span></div></article>
+                <article class="gallery-item cities"><img src="images/196.jpg" alt="Bhopal" loading="lazy"><div class="card-body"><h5>Bhopal</h5><span class="card-cat">Cities</span></div></article>
             </div>
 
-            <!-- ADVENTURE -->
-            <div class="gallery-item adventure glass-card">
-                <img src="images/149.jpg" alt="Rishikesh">
-                <div class="card-body"><h5>Rishikesh</h5></div>
+            <div class="page-links">
+                <a href="./places.html" class="btn-outline-dark">&larr; Back: Destinations</a>
+                <a href="./travelinfo.html" class="btn-luxury">Next: Travel Info &rarr;</a>
             </div>
-            <div class="gallery-item adventure glass-card">
-                <img src="images/150.webp" alt="Bir Billing">
-                <div class="card-body"><h5>Bir Billing</h5></div>
-            </div>
-            <div class="gallery-item adventure glass-card">
-                <img src="images/151.avif" alt="Auli">
-                <div class="card-body"><h5>Auli</h5></div>
-            </div>
-            <div class="gallery-item adventure glass-card">
-                <img src="images/152.jpg" alt="Andaman & Nicobar Islands">
-                <div class="card-body"><h5>Andaman & Nicobar Islands</h5></div>
-            </div>
-            <div class="gallery-item adventure glass-card">
-                <img src="images/153.jpg" alt="Ladakh">
-                <div class="card-body"><h5>Ladakh</h5></div>
-            </div>
-            <div class="gallery-item adventure glass-card">
-                <img src="images/154.jpg" alt="Meghalaya">
-                <div class="card-body"><h5>Meghalaya</h5></div>
-            </div>
-            <div class="gallery-item adventure glass-card">
-                <img src="images/155.jpg" alt="Coorg">
-                <div class="card-body"><h5>Coorg</h5></div>
-            </div>
-            <div class="gallery-item adventure glass-card">
-                <img src="images/156.jpg" alt="Jaisalmer">
-                <div class="card-body"><h5>Jaisalmer</h5></div>
-            </div>
-            <div class="gallery-item adventure glass-card">
-                <img src="images/157.jpg" alt="Dandeli">
-                <div class="card-body"><h5>Dandeli</h5></div>
-            </div>
-            <div class="gallery-item adventure glass-card">
-                <img src="images/158.jpg" alt="Ziro Valley">
-                <div class="card-body"><h5>Ziro Valley</h5></div>
-            </div>
-            <div class="gallery-item adventure glass-card">
-                <img src="images/159.jpg" alt="Sikkim">
-                <div class="card-body"><h5>Sikkim</h5></div>
-            </div>
-            <div class="gallery-item adventure glass-card">
-                <img src="images/160.jpg" alt="McLeodganj">
-                <div class="card-body"><h5>McLeodganj</h5></div>
-            </div>
-
-            <!-- CULTURE & FESTIVALS -->
-            <div class="gallery-item culture glass-card">
-                <img src="images/161.jpg" alt="Varanasi">
-                <div class="card-body"><h5>Varanasi</h5></div>
-            </div>
-            <div class="gallery-item culture glass-card">
-                <img src="images/162.jpg" alt="Jaipur">
-                <div class="card-body"><h5>Jaipur</h5></div>
-            </div>
-            <div class="gallery-item culture glass-card">
-                <img src="images/163.jpg" alt="Ahmedabad">
-                <div class="card-body"><h5>Ahmedabad</h5></div>
-            </div>
-            <div class="gallery-item culture glass-card">
-                <img src="images/164.jpg" alt="Kolkata">
-                <div class="card-body"><h5>Kolkata</h5></div>
-            </div>
-            <div class="gallery-item culture glass-card">
-                <img src="images/165.avif" alt="Amritsar">
-                <div class="card-body"><h5>Amritsar</h5></div>
-            </div>
-            <div class="gallery-item culture glass-card">
-                <img src="images/166.jpg" alt="Madurai">
-                <div class="card-body"><h5>Madurai</h5></div>
-            </div>
-            <div class="gallery-item culture glass-card">
-                <img src="images/167.jpg" alt="Puri">
-                <div class="card-body"><h5>Puri</h5></div>
-            </div>
-            <div class="gallery-item culture glass-card">
-                <img src="images/168.avif" alt="Pushkar">
-                <div class="card-body"><h5>Pushkar</h5></div>
-            </div>
-            <div class="gallery-item culture glass-card">
-                <img src="images/169.webp" alt="Thrissur">
-                <div class="card-body"><h5>Thrissur</h5></div>
-            </div>
-            <div class="gallery-item culture glass-card">
-                <img src="images/170.jpg" alt="Mysuru">
-                <div class="card-body"><h5>Mysuru</h5></div>
-            </div>
-            <div class="gallery-item culture glass-card">
-                <img src="images/171.avif" alt="Udaipur">
-                <div class="card-body"><h5>Udaipur</h5></div>
-            </div>
-            <div class="gallery-item culture glass-card">
-                <img src="images/172.jpg" alt="Rann of Kutch">
-                <div class="card-body"><h5>Rann of Kutch</h5></div>
-            </div>
-
-            <!-- WILDLIFE -->
-            <div class="gallery-item wildlife glass-card">
-                <img src="images/173.jpg" alt="Jim Corbett National Park">
-                <div class="card-body"><h5>Jim Corbett National Park</h5></div>
-            </div>
-            <div class="gallery-item wildlife glass-card">
-                <img src="images/174.jpg" alt="Ranthambore National Park">
-                <div class="card-body"><h5>Ranthambore National Park</h5></div>
-            </div>
-            <div class="gallery-item wildlife glass-card">
-                <img src="images/175.jpg" alt="Kaziranga National Park">
-                <div class="card-body"><h5>Kaziranga National Park</h5></div>
-            </div>
-            <div class="gallery-item wildlife glass-card">
-                <img src="images/176.jpeg" alt="Gir National Park">
-                <div class="card-body"><h5>Gir National Park</h5></div>
-            </div>
-            <div class="gallery-item wildlife glass-card">
-                <img src="images/177.avif" alt="Bandhavgarh National Park">
-                <div class="card-body"><h5>Bandhavgarh National Park</h5></div>
-            </div>
-            <div class="gallery-item wildlife glass-card">
-                <img src="images/178.webp" alt="Kanha National Park">
-                <div class="card-body"><h5>Kanha National Park</h5></div>
-            </div>
-            <div class="gallery-item wildlife glass-card">
-                <img src="images/179.jpg" alt="Tadoba National Park">
-                <div class="card-body"><h5>Tadoba National Park</h5></div>
-            </div>
-            <div class="gallery-item wildlife glass-card">
-                <img src="images/180.jpg" alt="Sundarbans National Park">
-                <div class="card-body"><h5>Sundarbans National Park</h5></div>
-            </div>
-            <div class="gallery-item wildlife glass-card">
-                <img src="images/181.jpg" alt="Periyar National Park">
-                <div class="card-body"><h5>Periyar National Park</h5></div>
-            </div>
-            <div class="gallery-item wildlife glass-card">
-                <img src="images/182.jpg" alt="Hemis National Park">
-                <div class="card-body"><h5>Hemis National Park</h5></div>
-            </div>
-            <div class="gallery-item wildlife glass-card">
-                <img src="images/183.jpg" alt="Manas National Park">
-                <div class="card-body"><h5>Manas National Park</h5></div>
-            </div>
-            <div class="gallery-item wildlife glass-card">
-                <img src="images/184.jpg" alt="Nagarhole National Park">
-                <div class="card-body"><h5>Nagarhole National Park</h5></div>
-            </div>
-
-            <!-- CITIES -->
-            <div class="gallery-item cities glass-card">
-                <img src="images/185.jpg" alt="Mumbai">
-                <div class="card-body"><h5>Mumbai</h5></div>
-            </div>
-            <div class="gallery-item cities glass-card">
-                <img src="images/186.jpg" alt="Delhi">
-                <div class="card-body"><h5>Delhi</h5></div>
-            </div>
-            <div class="gallery-item cities glass-card">
-                <img src="images/187.webp" alt="Bengaluru">
-                <div class="card-body"><h5>Bengaluru</h5></div>
-            </div>
-            <div class="gallery-item cities glass-card">
-                <img src="images/188.jpg" alt="Hyderabad">
-                <div class="card-body"><h5>Hyderabad</h5></div>
-            </div>
-            <div class="gallery-item cities glass-card">
-                <img src="images/189.jpg" alt="Chennai">
-                <div class="card-body"><h5>Chennai</h5></div>
-            </div>
-            <div class="gallery-item cities glass-card">
-                <img src="images/190.jpg" alt="Kolkata">
-                <div class="card-body"><h5>Kolkata</h5></div>
-            </div>
-            <div class="gallery-item cities glass-card">
-                <img src="images/191.jpg" alt="Ahmedabad">
-                <div class="card-body"><h5>Ahmedabad</h5></div>
-            </div>
-            <div class="gallery-item cities glass-card">
-                <img src="images/192.jpg" alt="Jaipur">
-                <div class="card-body"><h5>Jaipur</h5></div>
-            </div>
-            <div class="gallery-item cities glass-card">
-                <img src="images/193.jpg" alt="Pune">
-                <div class="card-body"><h5>Pune</h5></div>
-            </div>
-            <div class="gallery-item cities glass-card">
-                <img src="images/194.jpg" alt="Surat">
-                <div class="card-body"><h5>Surat</h5></div>
-            </div>
-            <div class="gallery-item cities glass-card">
-                <img src="images/195.jpg" alt="Lucknow">
-                <div class="card-body"><h5>Lucknow</h5></div>
-            </div>
-            <div class="gallery-item cities glass-card">
-                <img src="images/196.jpg" alt="Bhopal">
-                <div class="card-body"><h5>Bhopal</h5></div>
-            </div>
-
-        </div>
-
-        <!-- Navigation Links -->
-        <div class="page-links" style="margin-top: 60px;">
-            <a href="./places.html" class="btn-secondary">← Back: Places</a>
-            <a href="./travelinfo.html" class="btn-primary">Next: Travel Info →</a>
         </div>
     </main>
 
     <footer class="site-footer">
-        <p>&copy; 2026 Incredible India. All rights reserved.</p>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="./index.html" class="nav-brand">
+                        <svg class="nav-brand-mark" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+                            <circle cx="18" cy="18" r="15.5" opacity="0.55"/>
+                            <path d="M18 5C21.5 11.5 21.5 20 18 25C14.5 20 14.5 11.5 18 5Z"/>
+                            <path d="M18 25C22 19 27.5 16.5 31 16C28.5 22 23.5 25.5 18 25Z"/>
+                            <path d="M18 25C14 19 8.5 16.5 5 16C7.5 22 12.5 25.5 18 25Z"/>
+                            <line x1="12" y1="28.5" x2="24" y2="28.5"/>
+                        </svg>
+                        <span class="nav-brand-text">
+                            <span class="nav-brand-title">Incredible India</span>
+                            <span class="nav-brand-sub">The Travel Journal</span>
+                        </span>
+                    </a>
+                    <p>A curated digital travel journal celebrating India&rsquo;s architecture, landscapes, living traditions, and timeless hospitality.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="./about.html">About India</a></li>
+                        <li><a href="./index.html#explorer">Interactive Map</a></li>
+                        <li><a href="./places.html">Destinations</a></li>
+                        <li><a href="./gallery.html">Photo Gallery</a></li>
+                        <li><a href="./travelinfo.html">Travel Info</a></li>
+                        <li><a href="./contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Popular Destinations</h4>
+                    <ul>
+                        <li><a href="./rajasthan.html">Rajasthan</a></li>
+                        <li><a href="./tamilnadu.html">Tamil Nadu</a></li>
+                        <li><a href="./madhyapradesh.html">Madhya Pradesh</a></li>
+                        <li><a href="./westbengal.html">West Bengal</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Visitor Desk</h4>
+                    <ul>
+                        <li>Tourist Information Center<br>Main Road, Rajkot, Gujarat, India</li>
+                        <li><a href="mailto:travel@world.com">travel@world.com</a></li>
+                        <li><a href="tel:+919973015831">+91 99730 15831</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Incredible India. All rights reserved.</span>
+                <span>Curated with pride &middot; Incredible India Travel Guide</span>
+            </div>
+        </div>
     </footer>
 
     <script src="js/main.js"></script>
